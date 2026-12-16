@@ -116,5 +116,8 @@
   "popeQuote": "„Technologische Innovation kann in gewisser Weise eine menschliche Form der Teilnahme am göttlichen Schöpfungsakt sein.“",
   "illustration": "KI-generierte Illustration",
   "sourceLabel": "Zum Wortlaut über das Erzbistum Köln",
-  "sourceUrl": "https://www.erzbistum-koeln.de/news/Magnifica-humanitas-Erste-Enzyklika-von-Leo-XIV.-veroeffentlicht/"
+  "sourceUrl": "https://www.erzbistum-koeln.de/news/Magnifica-humanitas-Erste-Enzyklika-von-Leo-XIV.-veroeffentlicht/",
+  "aiBadge": "KI",
+  "aiDescription": "Mit KI erstellte Illustration",
+  "showEmail": "E-Mail-Adresse anzeigen"
 }

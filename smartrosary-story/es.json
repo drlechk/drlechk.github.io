@@ -116,5 +116,8 @@
   "popeQuote": "«La innovación tecnológica puede ser, en cierto modo, una forma humana de participación en el acto divino de la creación.»",
   "illustration": "Ilustración generada con IA",
   "sourceLabel": "Leer la encíclica a través de la Conferencia Episcopal Española",
-  "sourceUrl": "https://www.conferenciaepiscopal.es/magnifica-humanitas-primera-enciclica-del-papa-leon-xiv/"
+  "sourceUrl": "https://www.conferenciaepiscopal.es/magnifica-humanitas-primera-enciclica-del-papa-leon-xiv/",
+  "aiBadge": "IA",
+  "aiDescription": "Ilustración generada con IA",
+  "showEmail": "Mostrar dirección de correo"
 }

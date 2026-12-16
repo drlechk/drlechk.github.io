@@ -1,21 +1,15 @@
-@font-face{font-family:Manrope;src:url('manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
+html{scroll-padding-top:72px}
 :root{--bg:#f5f9fe;--panel:#fff;--ink:#112f52;--body:#354f6a;--blue:#065fae;--gold:#a97927;--line:#d4e2f0;--soft:#e6f2ff;--serif:Baskerville,'Iowan Old Style',Georgia,serif;color-scheme:light}
 [data-sr-theme=dark]{--bg:#07162a;--panel:#0e223c;--ink:#f4f8ff;--body:#c1d3e9;--blue:#90ccff;--gold:#f3d795;--line:#294462;--soft:#16385b;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--body);font:500 17px/1.76 Manrope,system-ui,sans-serif}
+html[data-site] body{margin:0;background:var(--bg);color:var(--body);font:500 17px/1.76 Manrope,system-ui,sans-serif}
 a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.25em;font-weight:700}
 a:hover{text-decoration:underline} :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-header{background:var(--panel);border-bottom:1px solid var(--line)}
-.bar,section,footer{margin:auto;width:min(90%,1120px)}
-.bar,.brand,nav,.links{display:flex;align-items:center;gap:24px}
-.bar{min-height:74px}.brand{gap:12px;font-weight:800;font-size:19px;letter-spacing:-.03em;color:var(--ink);text-decoration:none}
-button{color:var(--ink);border:0;background:var(--soft);border-radius:50%;width:42px;height:42px;cursor:pointer;display:grid;place-items:center}
-.brand{margin-right:auto}
-#sr-mode{flex-shrink:0;font:24px/1 system-ui}
+section,footer{margin:auto;width:min(90%,1120px)}
+.links{display:flex;align-items:center;gap:24px}
 h1,h2,h3{overflow-wrap:anywhere}
-@media(max-width:440px){header .bar{gap:8px}header .brand{gap:6px;font-size:15px}header .brand img{width:32px}}
 img{display:block;max-width:100%;height:auto}
-section{padding:clamp(46px,6.1vw,80px) 0;scroll-margin-top:12px}
+section{padding:clamp(46px,6.1vw,80px) 0;scroll-margin-top:8px}
 .row{display:grid;align-items:center;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,6vw,82px)}
 h1,h2,h3,blockquote{margin:0;color:var(--ink);font:400 clamp(35px,3.8vw,51px)/1.07 var(--serif);letter-spacing:-.032em;text-wrap:balance}
 h1{font-size:clamp(43px,5.1vw,70px)}h1 em,blockquote em{color:var(--blue)}
@@ -162,16 +156,15 @@ blockquote{font-size:clamp(32px,3.5vw,47px);line-height:1.17}
 .signature{font:italic 35px var(--serif);color:var(--ink)}
 small{display:block;font-size:13px;margin-top:8px}
 footer{padding:24px 0 36px;font-size:13px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:900px){body{font-size:16px}.row,#intro,#gemeinde,#motiv{grid-template-columns:1fr;gap:32px}section{max-width:650px}.bar{min-height:66px;gap:14px}#intro .photo>img{aspect-ratio:auto}
+@media(max-width:900px){body{font-size:16px}.row,#intro,#gemeinde,#motiv{grid-template-columns:1fr;gap:32px}section{max-width:650px}#intro .photo>img{aspect-ratio:auto}
 .community{border:0;border-top:1px solid var(--line);padding:24px 0 0}.exam{order:2}.community img{width:148px;margin-top:0}#reisen{padding-top:10px}}
-@media(max-width:815px){button{margin-left:auto}.brand{font-size:17px}.bar,section,footer{width:89%}h1{font-size:clamp(38px,9vw,54px)}.photo{border-radius:16px}.links{gap:10px 16px}.over{font-size:11px}}
+@media(max-width:815px){section,footer{width:89%}h1{font-size:clamp(38px,9vw,54px)}.photo{border-radius:16px}.links{gap:10px 16px}.over{font-size:11px}}
 html:lang(de){--display:url("displays/exam-de.webp")}
 html:lang(en){--display:url("displays/exam-en.webp")}
 html:lang(pl){--display:url("displays/exam-pl.webp")}
 html:lang(es){--display:url("displays/exam-es.webp")}
 html:lang(pt){--display:url("displays/exam-pt.webp")}
 html:lang(fr){--display:url("displays/exam-fr.webp")}
-#lang{padding:9px 5px;border:1px solid var(--line);border-radius:8px;font:700 14px Manrope,sans-serif;background:var(--panel);color:var(--ink)}
 #intention{padding-bottom:0}
 .prayer-card{background:var(--panel);border:1px solid var(--line);padding:clamp(24px,4vw,48px);border-radius:22px;text-align:center}
 .prayer-card img{margin:0 auto 18px}
@@ -180,7 +173,6 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
 .app-views figure{margin:0}
 .app-views img{width:100%;border-radius:8% / 4%;box-shadow:0 12px 30px #09284c20}
 @media(max-width:900px){.app-views{order:2}}
-@media(max-width:380px){header .bar{width:95%;gap:5px}}
 
 .device-history figure{margin:0}
 .device-history .rosary-stage{--d:min(98cqw,416px)}

@@ -116,5 +116,8 @@
   "popeQuote": "«A inovação tecnológica pode ser, em certo sentido, uma forma humana de participar no ato divino da criação.»",
   "illustration": "Ilustração gerada por IA",
   "sourceLabel": "Ler a encíclica através da Conferência Nacional dos Bispos do Brasil",
-  "sourceUrl": "https://www.cnbb.org.br/a-primeira-enciclica-de-leao-xiv-a-ia-deve-servir-a-humanidade-nao-ao-poder-de-poucos/"
+  "sourceUrl": "https://www.cnbb.org.br/a-primeira-enciclica-de-leao-xiv-a-ia-deve-servir-a-humanidade-nao-ao-poder-de-poucos/",
+  "aiBadge": "IA",
+  "aiDescription": "Ilustração gerada por IA",
+  "showEmail": "Mostrar endereço de e-mail"
 }

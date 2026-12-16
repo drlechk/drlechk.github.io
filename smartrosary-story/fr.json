@@ -116,5 +116,8 @@
   "popeQuote": "« L’innovation technologique peut être, d’une certaine manière, une forme humaine de participation à l’acte divin de la création. »",
   "illustration": "Illustration générée par IA",
   "sourceLabel": "Accéder au texte via le diocèse de Paris",
-  "sourceUrl": "https://dioceseparis.fr/encyclique-magnifica-humanitas.html"
+  "sourceUrl": "https://dioceseparis.fr/encyclique-magnifica-humanitas.html",
+  "aiBadge": "IA",
+  "aiDescription": "Illustration générée par IA",
+  "showEmail": "Afficher l’adresse e-mail"
 }

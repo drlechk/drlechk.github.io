@@ -116,5 +116,8 @@
   "popeQuote": "“In one sense, technological innovation can represent human participation in the divine act of creation.”",
   "illustration": "AI-generated illustration",
   "sourceLabel": "Read the encyclical via the Dicastery for Promoting Integral Human Development",
-  "sourceUrl": "https://www.humandevelopment.va/en/magnifica-humanitas/l-enciclica.html"
+  "sourceUrl": "https://www.humandevelopment.va/en/magnifica-humanitas/l-enciclica.html",
+  "aiBadge": "AI",
+  "aiDescription": "AI-generated illustration",
+  "showEmail": "Show email address"
 }

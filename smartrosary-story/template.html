@@ -22,15 +22,19 @@
     document.documentElement.dataset.srTheme = mode === 'dark' || mode === 'light' ? mode :
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="design/about.css">
-  <script defer src="design/site.js"></script>
+  <link rel="stylesheet" href="design/base.css">
+  <link rel="stylesheet" href="design/about.css?v=mast-1">
+  <link rel="stylesheet" href="design/disclosure.css">
+  <script defer src="design/site.js?v=disclosure-1"></script>
 </head>
 <body>
-<header><div class="bar">
-  <a class="brand sr-home" href="https://drlechk.github.io/smartrosary/" aria-label="Smart Rosary"><img src="favicon.svg" alt="" width="42" height="42">Smart Rosary</a>
-  <button type="button" aria-label="Theme" id="sr-mode">☾</button>
-  <select id="lang" aria-label="{{copy.language}}">{{options}}</select>
-</div></header>
+<header class="sr-mast">
+  <a class="sr-logo sr-home" href="https://drlechk.github.io/smartrosary/" aria-label="Smart Rosary"><img src="favicon.svg" alt="" width="39" height="39">Smart Rosary</a>
+  <div class="sr-tools">
+    <button id="sr-mode" type="button" hidden aria-label="Theme"></button>
+    <select class="sr-language" id="lang" aria-label="{{copy.language}}">{{options}}</select>
+  </div>
+</header>
 <script>
   document.getElementById('lang').addEventListener('change', event => {
     const lang = event.target.value;
@@ -45,7 +49,7 @@
 <p>{{copy.joke}}<span aria-hidden="true"> 😊</span></p>
 <p>{{copy.name}}</p>
 <p>{{copy.aiIntro}}</p>
-</div><figure class="photo"><img alt="{{copy.desk}}" src="design/about/werkbank.webp" width="1536" height="1024"></figure></section>
+</div><figure class="photo"><img alt="{{copy.desk}}" src="design/about/werkbank.webp" width="1536" height="1024"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure></section>
 <div class="band"><section class="row" id="gemeinde">
 <div><p class="over">{{copy.roots}}</p><h2>{{copy.origins}}</h2>
 <p>{{copy.poland}}</p>
@@ -55,7 +59,7 @@
 <p>{{copy.visit}}</p>
 <div class="links"><a href="https://www.pmkduesseldorf.de/">{{copy.website}}</a><a href="https://www.facebook.com/pmk.duesseldorf">Facebook</a><a href="https://www.instagram.com/pmk_dus/">Instagram</a></div>
 </aside></section></div>
-<section id="idee" class="row"><figure class="photo exam"><img src="design/waveshare-exam.webp" width="1536" height="1024" alt="{{copy.exam}}"></figure>
+<section id="idee" class="row"><figure class="photo exam"><img src="design/waveshare-exam.webp" width="1536" height="1024" alt="{{copy.exam}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure>
 <div><p class="over">{{copy.beginning}}</p><h2>{{copy.hall}}</h2>
 <p>{{copy.students}}</p>
 <p>{{copy.discreet}}</p>
@@ -65,7 +69,7 @@
 <p>{{copy.conferences}}</p>
 <p>{{copy.pilot}}<span aria-hidden="true"> 😉</span></p>
 <p>{{copy.train}}</p></div>
-<figure class="photo"><img src="design/about/flug.webp" width="1536" height="1024" alt="{{copy.flight}}"></figure></section>
+<figure class="photo"><img src="design/about/flug.webp" width="1536" height="1024" alt="{{copy.flight}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure></section>
 <div class="band"><section class="center" id="pause"><p class="over">{{copy.everyday}}</p><h2>{{copy.bead}}</h2>
 <p>{{copy.dropped}}</p>
 <p>{{copy.resume}}</p></section>
@@ -196,7 +200,7 @@
 <p>{{copy.rights}}</p>
 <h3 id="kontakt">{{copy.contactHeading}}</h3>
 <p>{{copy.contact}}</p>
-<p><a href="mailto:drlechko@gmail.com">drlechko@gmail.com</a></p>
+<p><button type="button" data-show-email>{{copy.showEmail}}</button></p>
 </section></main>
 <footer><span>© 2026 SmartRosary and its contributors</span><a href="#hinweise">{{copy.legal}}</a><a href="https://github.com/drlechk/smartrosary/blob/main/LICENSE">{{copy.license}}</a><a href="#anfang">{{copy.top}}</a></footer>
 </body>
