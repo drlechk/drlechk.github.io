@@ -1,7 +1,7 @@
 {
   "about": "Über uns",
   "title": "Eigentlich müsste hier <em>„Über mich“</em> stehen.",
-  "joke": "Wenn sich bei Smart Rosary die Entwicklungsabteilung mit dem Designteam zusammensetzt, führe ich ein Selbstgespräch.",
+  "joke": "Wenn sich bei Smart Rosary die Entwicklungsabteilung mit dem Designteam zusammensetzt, führe ich fröhlich ein Selbstgespräch.",
   "name": "Ich heiße <strong>Lech Kolonko</strong>. Ich möchte euch erzählen, wie aus einer Idee im Hörsaal mein digitaler Rosenkranz wurde.",
   "desk": "Ein hölzerner Rosenkranz und ein Mikrocontroller auf einem Notizbuch mit Schaltskizzen.",
   "roots": "Meine Wurzeln",
@@ -104,5 +104,17 @@
   "deviceHistory": "Dafür kann das Handy in der Tasche bleiben. Auf dem Smart Rosary sehe ich meinen Gebetsverlauf für einen Tag, eine Woche, einen Monat oder ein Jahr. Die schraffierten Abschnitte zeigen mir, wann ich mit einem besonderen Anliegen gebetet habe.",
   "historyAlt": "Wochenverlauf auf dem Smart Rosary mit farbigen Balken und schraffierten Abschnitten für Gebete mit Intention.",
   "historyCaption": "Gebetsverlauf auf dem Smart Rosary · Beispielwoche",
-  "inApp": "Ein Blick in die App"
+  "inApp": "Ein Blick in die App",
+  "aiIntro": "Beim Programmieren und Gestalten hilft mir <a href=\"#ki\">künstliche Intelligenz</a>. So kann ich neue Ideen schnell ausprobieren. Große Teile des Codes und viele der Illustrationen und Hintergrundbilder sind mit ihrer Hilfe entstanden.",
+  "aiLabel": "Glaube und künstliche Intelligenz",
+  "aiTitle": "Technik im Dienst des Gebets",
+  "aiFaith": "Als Ingenieur freue ich mich, wenn aus einer Idee schnell etwas wird, das ich in der Hand halten kann. Als Katholik frage ich mich dabei auch, wem es dient.",
+  "aiExample": "Bei einem Marienbild zum Beispiel schaue ich mir den Entwurf auf dem kleinen Display an. Bleibt Marias Gesicht zwischen Kreuz und Perlen gut zu sehen? Hilft mir das Bild, beim Beten zur Ruhe zu kommen? Was ich übernehme und mit euch teile, entscheide und verantworte ich selbst.",
+  "aiAppeal": "Wenn Papst Leo XIV. in seiner Enzyklika von der Teilhabe an Gottes Schöpfung spricht, lese ich darin auch einen Auftrag. Lasst uns die Fähigkeiten, die Gott uns geschenkt hat, für das Gute einsetzen. Das gilt für mich gerade dann, wenn ich künstliche Intelligenz nutze.",
+  "pope": "Papst Leo XIV.",
+  "paragraph": "Nr. 111",
+  "popeQuote": "„Technologische Innovation kann in gewisser Weise eine menschliche Form der Teilnahme am göttlichen Schöpfungsakt sein.“",
+  "illustration": "KI-generierte Illustration",
+  "sourceLabel": "Zum Wortlaut über das Erzbistum Köln",
+  "sourceUrl": "https://www.erzbistum-koeln.de/news/Magnifica-humanitas-Erste-Enzyklika-von-Leo-XIV.-veroeffentlicht/"
 }

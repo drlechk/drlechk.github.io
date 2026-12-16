@@ -1,7 +1,7 @@
 {
   "about": "À propos",
   "title": "Il faudrait plutôt écrire <em>« À propos de moi ».</em>",
-  "joke": "Quand les ingénieurs de Smart Rosary se réunissent avec les designers, je parle tout seul.",
+  "joke": "Quand les ingénieurs de Smart Rosary se réunissent avec les designers, je bavarde joyeusement avec moi-même.",
   "name": "Je m’appelle <strong>Lech Kolonko</strong>. Voici comment une idée née dans un amphithéâtre est devenue mon chapelet numérique.",
   "desk": "Un chapelet en bois et un microcontrôleur sur un carnet de schémas.",
   "roots": "Mes racines",
@@ -104,5 +104,17 @@
   "deviceHistory": "Mon téléphone peut rester dans ma poche. Sur Smart Rosary, je consulte l’historique de mes prières par jour, semaine, mois ou année. Les parties hachurées indiquent quand j’ai prié à une intention particulière.",
   "historyAlt": "Historique de la semaine sur Smart Rosary avec des barres colorées et des hachures pour les prières avec intention.",
   "historyCaption": "Historique sur Smart Rosary · Exemple sur une semaine",
-  "inApp": "Un aperçu de l’application"
+  "inApp": "Un aperçu de l’application",
+  "aiIntro": "L’<a href=\"#ki\">intelligence artificielle</a> me permet de tester rapidement de nouvelles idées. Avec son aide, j’ai écrit une grande partie du code et créé bon nombre des illustrations et des fonds d’écran de Smart Rosary.",
+  "aiLabel": "Foi et intelligence artificielle",
+  "aiTitle": "La technique au service de la prière",
+  "aiFaith": "En tant qu’ingénieur, j’aime voir une idée prendre forme et devenir en peu de temps un objet que je peux tenir dans la main. En tant que catholique, je me demande aussi à qui cet objet rend service.",
+  "aiExample": "Quand je travaille sur une image de la Vierge, par exemple, je la regarde sur le petit écran du chapelet. Distingue-t-on bien le visage de Marie entre la croix et les grains ? Cette image m’aide-t-elle à me recueillir pour prier ? C’est moi qui choisis ce que je retiens et ce que je partage avec vous, et j’en assume la responsabilité.",
+  "aiAppeal": "Quand le pape Léon XIV évoque dans son encyclique notre participation à l’œuvre créatrice de Dieu, j’y entends aussi un appel. Mettons les dons que Dieu nous a faits au service du bien. Pour moi, cela vaut aussi pour ma façon d’utiliser l’intelligence artificielle.",
+  "pope": "Pape Léon XIV",
+  "paragraph": "n° 111",
+  "popeQuote": "« L’innovation technologique peut être, d’une certaine manière, une forme humaine de participation à l’acte divin de la création. »",
+  "illustration": "Illustration générée par IA",
+  "sourceLabel": "Accéder au texte via le diocèse de Paris",
+  "sourceUrl": "https://dioceseparis.fr/encyclique-magnifica-humanitas.html"
 }

@@ -42,8 +42,9 @@
 <section id="intro" class="row"><div>
 <p class="over">{{copy.about}}</p>
 <h1>{{copy.title}}</h1>
-<p>{{copy.joke}}</p>
+<p>{{copy.joke}}<span aria-hidden="true"> 😊</span></p>
 <p>{{copy.name}}</p>
+<p>{{copy.aiIntro}}</p>
 </div><figure class="photo"><img alt="{{copy.desk}}" src="design/about/werkbank.webp" width="1536" height="1024"></figure></section>
 <div class="band"><section class="row" id="gemeinde">
 <div><p class="over">{{copy.roots}}</p><h2>{{copy.origins}}</h2>
@@ -58,11 +59,11 @@
 <div><p class="over">{{copy.beginning}}</p><h2>{{copy.hall}}</h2>
 <p>{{copy.students}}</p>
 <p>{{copy.discreet}}</p>
-<p>{{copy.engineer}}</p></div></section>
+<p>{{copy.engineer}}<span aria-hidden="true"> 🙂</span></p></div></section>
 <section class="row" id="reisen"><div>
 <p class="over">{{copy.travel}}</p><h2>{{copy.clouds}}</h2>
 <p>{{copy.conferences}}</p>
-<p>{{copy.pilot}}</p>
+<p>{{copy.pilot}}<span aria-hidden="true"> 😉</span></p>
 <p>{{copy.train}}</p></div>
 <figure class="photo"><img src="design/about/flug.webp" width="1536" height="1024" alt="{{copy.flight}}"></figure></section>
 <div class="band"><section class="center" id="pause"><p class="over">{{copy.everyday}}</p><h2>{{copy.bead}}</h2>
@@ -136,6 +137,25 @@
 <p>{{copy.motif}}</p>
 <p>{{copy.dedication}}</p>
 </div><figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/pmk.png" width="368" height="448" alt="{{copy.wall}}"></div></div></div><figcaption>{{copy.wallLabel}}</figcaption></figure></section></div>
+<section class="row" id="ki">
+  <div>
+    <p class="over">{{copy.aiLabel}}</p>
+    <h2>{{copy.aiTitle}}</h2>
+    <p>{{copy.aiFaith}}</p>
+    <p>{{copy.aiExample}}</p>
+    <p>{{copy.aiAppeal}}</p>
+  </div>
+  <figure>
+    <img src="design/about/leo-xiv.webp" width="480" height="640" loading="lazy" alt="{{copy.pope}} · {{copy.illustration}}">
+    <blockquote>{{copy.popeQuote}}</blockquote>
+    <figcaption>
+      <strong>{{copy.pope}}</strong>
+      <cite>Magnifica humanitas</cite>, {{copy.paragraph}}
+      <a href="{{copy.sourceUrl}}">{{copy.sourceLabel}} ↗</a>
+      <small>{{copy.illustration}}</small>
+    </figcaption>
+  </figure>
+</section>
 <section class="center" id="geschenk"><p class="over">{{copy.cost}}</p>
 <h2>{{copy.gift}}</h2>
 <p>{{copy.money}}</p>

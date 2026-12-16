@@ -41,6 +41,14 @@ h1+p{font:400 clamp(20px,2.1vw,26px)/1.42 var(--serif);color:var(--ink)}
 .exam:before{content:'';position:absolute;z-index:1;left:37.83%;top:45.9%;width:8.92%;height:18.55%;border-radius:20% / 15%;background:var(--display) center/100% 100%}
 #reisen{padding-top:0}
 .center{width:min(90%,710px);margin:auto}
+#ki{border-bottom:1px solid var(--line)}
+#ki figure{margin:0;text-align:center}
+#ki img{width:156px;margin:0 auto 24px;border-radius:78px 78px 12px 12px}
+#ki blockquote{font-size:clamp(25px,2.4vw,32px);line-height:1.24;letter-spacing:-.02em}
+#ki figcaption{font-size:15px;margin-top:18px}
+#ki strong{display:block}
+#ki small{display:block;margin:20px auto 0;font-size:12px;line-height:1.75;text-wrap:balance}
+#ki figcaption a{display:block;max-width:385px;margin:6px auto 0;font-size:14px;text-wrap:balance}
 #mitmachen{padding-top:0}
 .rosary-stage { display:grid; grid-template-columns:minmax(0,1fr); place-items:center; width:100%; isolation:isolate; padding:12px 0 6px; }
 .rosary-case {

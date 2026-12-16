@@ -1,7 +1,7 @@
 {
   "about": "Sobre nós",
   "title": "Na verdade, devia dizer <em>«Sobre mim».</em>",
-  "joke": "Quando a equipa de desenvolvimento do Smart Rosary se reúne com a equipa de design, estou a falar sozinho.",
+  "joke": "Quando a equipa de desenvolvimento do Smart Rosary se reúne com a equipa de design, fico a conversar alegremente comigo mesmo.",
   "name": "Chamo-me <strong>Lech Kolonko</strong>. Vou contar-vos como uma ideia que tive num anfiteatro se tornou o meu terço digital.",
   "desk": "Um terço de madeira e um microcontrolador sobre desenhos de circuitos.",
   "roots": "As minhas raízes",
@@ -104,5 +104,17 @@
   "deviceHistory": "O telemóvel pode ficar no bolso. No Smart Rosary consulto o histórico das minhas orações por dia, semana, mês ou ano. As zonas às riscas mostram quando rezei com uma intenção especial.",
   "historyAlt": "Histórico semanal no Smart Rosary com barras coloridas e zonas às riscas para as orações com intenção.",
   "historyCaption": "Histórico no Smart Rosary · Exemplo de uma semana",
-  "inApp": "Uma vista de olhos na aplicação"
+  "inApp": "Uma vista de olhos na aplicação",
+  "aiIntro": "A <a href=\"#ki\">inteligência artificial</a> ajuda-me a experimentar rapidamente novas ideias. Com a sua ajuda, escrevi grande parte do código e criei muitas das ilustrações e imagens de fundo do Smart Rosary.",
+  "aiLabel": "Fé e inteligência artificial",
+  "aiTitle": "A tecnologia ao serviço da oração",
+  "aiFaith": "Como engenheiro, alegra-me ver uma ideia ganhar forma e, em pouco tempo, tornar-se algo que posso ter na mão. Como católico, também me pergunto a quem serve.",
+  "aiExample": "Quando trabalho numa imagem de Nossa Senhora, por exemplo, vejo como fica no pequeno ecrã do terço. Vê-se bem o rosto de Maria entre a cruz e as contas? A imagem ajuda-me a encontrar o silêncio interior para rezar? Sou eu que decido o que aproveito e partilho convosco, e assumo a responsabilidade por essas escolhas.",
+  "aiAppeal": "Quando o Papa Leão XIV fala na sua encíclica da nossa participação na obra criadora de Deus, ouço também um apelo. Ponhamos os dons que Deus nos deu ao serviço do bem. Para mim, isso inclui a forma como uso a inteligência artificial.",
+  "pope": "Papa Leão XIV",
+  "paragraph": "n.º 111",
+  "popeQuote": "«A inovação tecnológica pode ser, em certo sentido, uma forma humana de participar no ato divino da criação.»",
+  "illustration": "Ilustração gerada por IA",
+  "sourceLabel": "Ler a encíclica através da Conferência Nacional dos Bispos do Brasil",
+  "sourceUrl": "https://www.cnbb.org.br/a-primeira-enciclica-de-leao-xiv-a-ia-deve-servir-a-humanidade-nao-ao-poder-de-poucos/"
 }

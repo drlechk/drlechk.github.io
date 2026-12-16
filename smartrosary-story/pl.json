@@ -1,7 +1,7 @@
 {
   "about": "O nas",
   "title": "Właściwie powinno tu być <em>„O mnie”.</em>",
-  "joke": "Kiedy w Smart Rosary dział rozwoju zwołuje spotkanie z projektantami, rozmawiam sam ze sobą.",
+  "joke": "Kiedy w Smart Rosary dział rozwoju zwołuje spotkanie z projektantami, ucinam sobie wesołą pogawędkę z samym sobą.",
   "name": "Nazywam się <strong>Lech Kolonko</strong>. Opowiem Wam, jak z pomysłu, który przyszedł mi do głowy w sali wykładowej, powstał mój cyfrowy różaniec.",
   "desk": "Drewniany różaniec i mikrokontroler na szkicu układu elektronicznego.",
   "roots": "Moje korzenie",
@@ -104,5 +104,17 @@
   "deviceHistory": "Telefon może zostać w kieszeni. Na Smart Rosary widzę historię modlitwy z wybranego dnia, tygodnia, miesiąca lub roku. Zakreskowane części słupków pokazują, kiedy modliłem się w szczególnej intencji.",
   "historyAlt": "Historia tygodnia na Smart Rosary. Zakreskowane części kolorowych słupków oznaczają modlitwę z intencją.",
   "historyCaption": "Historia modlitwy na Smart Rosary · Przykładowy tydzień",
-  "inApp": "Spojrzenie na aplikację"
+  "inApp": "Spojrzenie na aplikację",
+  "aiIntro": "W programowaniu i projektowaniu pomaga mi <a href=\"#ki\">sztuczna inteligencja</a>. Dzięki niej mogę szybko wypróbować nowe pomysły. Z jej pomocą powstała duża część kodu oraz wiele ilustracji i tapet.",
+  "aiLabel": "Wiara i sztuczna inteligencja",
+  "aiTitle": "Technika w służbie modlitwy",
+  "aiFaith": "Jako inżynier cieszę się, kiedy pomysł szybko przybiera kształt czegoś, co mogę wziąć do ręki. Jako katolik pytam też siebie, komu to służy.",
+  "aiExample": "Kiedy na przykład pracuję nad wizerunkiem Matki Bożej, oglądam go na małym ekranie różańca. Czy między krzyżykiem a paciorkami dobrze widać twarz Maryi? Czy ten obraz pomaga mi się wyciszyć na modlitwie? Sam decyduję, co wybieram i czym się z wami dzielę, i biorę za to odpowiedzialność.",
+  "aiAppeal": "Gdy w encyklice papieża Leona XIV czytam o naszym udziale w Bożym dziele stworzenia, słyszę w tych słowach także wezwanie. Wykorzystujmy dary, które otrzymaliśmy od Boga, dla dobra innych. Dla mnie dotyczy to również tego, jak korzystam ze sztucznej inteligencji.",
+  "pope": "Papież Leon XIV",
+  "paragraph": "nr 111",
+  "popeQuote": "„Innowacja technologiczna może być w pewnym sensie ludzką formą uczestnictwa w Bożym akcie stworzenia.”",
+  "illustration": "Ilustracja wygenerowana przez AI",
+  "sourceLabel": "Pełny tekst w serwisie Katolickiej Agencji Informacyjnej",
+  "sourceUrl": "https://www.ekai.pl/dokumenty/magnifica-humanitas-15-maja-2027/#:~:text=Innowacja%20technologiczna%20mo%C5%BCe%20by%C4%87"
 }

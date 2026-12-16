@@ -1,7 +1,7 @@
 {
   "about": "Sobre nosotros",
   "title": "En realidad debería decir <em>«Sobre mí».</em>",
-  "joke": "Cuando el equipo de desarrollo de Smart Rosary se reúne con el de diseño, hablo solo.",
+  "joke": "Cuando el equipo de desarrollo de Smart Rosary se reúne con el de diseño, me pongo a charlar tan contento conmigo mismo.",
   "name": "Me llamo <strong>Lech Kolonko</strong>. Os cuento cómo una idea que tuve en un aula se convirtió en mi rosario digital.",
   "desk": "Un rosario de madera y un microcontrolador sobre unos esquemas electrónicos.",
   "roots": "Mis raíces",
@@ -104,5 +104,17 @@
   "deviceHistory": "El móvil puede quedarse en el bolsillo. En Smart Rosary consulto mi historial de oración por día, semana, mes o año. Las franjas rayadas me muestran cuándo recé con una intención especial.",
   "historyAlt": "Historial semanal en Smart Rosary con barras de colores y zonas rayadas para las oraciones con intención.",
   "historyCaption": "Historial de oración en Smart Rosary · Semana de ejemplo",
-  "inApp": "Un vistazo a la aplicación"
+  "inApp": "Un vistazo a la aplicación",
+  "aiIntro": "La <a href=\"#ki\">inteligencia artificial</a> me permite probar nuevas ideas en poco tiempo. Con su ayuda he escrito buena parte del código y he creado muchas de las ilustraciones y los fondos de pantalla de Smart Rosary.",
+  "aiLabel": "Fe e inteligencia artificial",
+  "aiTitle": "La tecnología al servicio de la oración",
+  "aiFaith": "Como ingeniero, me ilusiona ver cómo una idea se convierte en poco tiempo en algo que puedo tener en la mano. Como católico, también me pregunto a quién le sirve.",
+  "aiExample": "Cuando trabajo en una imagen de la Virgen, por ejemplo, la miro en la pequeña pantalla del rosario. ¿Se ve bien el rostro de María entre la cruz y las cuentas? ¿Me ayuda la imagen a recogerme para rezar? Yo decido qué conservar y qué compartir con vosotros, y asumo la responsabilidad de esas decisiones.",
+  "aiAppeal": "Cuando el papa León XIV habla en su encíclica de nuestra participación en la obra creadora de Dios, oigo también una llamada. Pongamos los dones que Dios nos ha dado al servicio del bien. Para mí, eso incluye la forma en que utilizo la inteligencia artificial.",
+  "pope": "Papa León XIV",
+  "paragraph": "n.º 111",
+  "popeQuote": "«La innovación tecnológica puede ser, en cierto modo, una forma humana de participación en el acto divino de la creación.»",
+  "illustration": "Ilustración generada con IA",
+  "sourceLabel": "Leer la encíclica a través de la Conferencia Episcopal Española",
+  "sourceUrl": "https://www.conferenciaepiscopal.es/magnifica-humanitas-primera-enciclica-del-papa-leon-xiv/"
 }

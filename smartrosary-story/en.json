@@ -1,7 +1,7 @@
 {
   "about": "About us",
   "title": "It really ought to say <em>“About me”.</em>",
-  "joke": "When the Smart Rosary engineering and design teams get together, I’m talking to myself.",
+  "joke": "When the Smart Rosary engineering and design teams get together, I’m happily chatting away to myself.",
   "name": "I’m <strong>Lech Kolonko</strong>. Here’s how an idea in a lecture hall became my digital rosary.",
   "desk": "A wooden rosary and microcontroller on a notebook of circuit sketches.",
   "roots": "My roots",
@@ -104,5 +104,17 @@
   "deviceHistory": "My phone can stay in my pocket. Smart Rosary shows my prayer history by day, week, month or year. The striped sections tell me when I prayed with a particular intention.",
   "historyAlt": "Weekly history on Smart Rosary with coloured bars and striped sections for prayers with an intention.",
   "historyCaption": "Prayer history on Smart Rosary · Sample week",
-  "inApp": "A look inside the app"
+  "inApp": "A look inside the app",
+  "aiIntro": "I use <a href=\"#ki\">artificial intelligence</a> to try out new ideas quickly. It helped me write much of the code and create many of the illustrations and wallpapers for Smart Rosary.",
+  "aiLabel": "Faith and artificial intelligence",
+  "aiTitle": "Technology in the service of prayer",
+  "aiFaith": "As an engineer, I love seeing an idea quickly take shape as something I can hold in my hand. As a Catholic, I also ask myself who it serves.",
+  "aiExample": "When I work on an image of Our Lady, for example, I look at it on the little screen. Can I still see Mary’s face clearly between the cross and the beads? Does the image help me find a moment of stillness as I pray? I decide what to keep and share with you, and I take responsibility for those choices.",
+  "aiAppeal": "When Pope Leo XIV writes in his encyclical about sharing in God’s work of creation, I hear a call to put the gifts God has given us to good use. For me, that includes the way I use artificial intelligence.",
+  "pope": "Pope Leo XIV",
+  "paragraph": "no. 111",
+  "popeQuote": "“In one sense, technological innovation can represent human participation in the divine act of creation.”",
+  "illustration": "AI-generated illustration",
+  "sourceLabel": "Read the encyclical via the Dicastery for Promoting Integral Human Development",
+  "sourceUrl": "https://www.humandevelopment.va/en/magnifica-humanitas/l-enciclica.html"
 }
