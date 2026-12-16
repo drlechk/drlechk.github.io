@@ -90,7 +90,7 @@
   "editor": "Ajouter une intention au tableau de bord",
   "check": "Ai-je déjà prié pour cela aujourd’hui ?",
   "busy": "Après une journée chargée, je me rappelle avoir voulu prier. Mais l’ai-je fait ? Ma montre me dit combien de kilomètres j’ai parcourus. Pour la prière aussi, un petit aide-mémoire est parfois utile.",
-  "tracker": "Les statistiques donnent un aperçu de mes prières. L’historique indique si une prière avec intention a été enregistrée aujourd’hui. À moi de me rappeler laquelle.",
+  "tracker": "Sur le grand écran, je vois aussi combien de temps j’ai consacré à la prière et je peux regarder le détail de ma journée. L’historique ne précise pas quelle intention j’avais choisie. À moi de m’en souvenir.",
   "stats": "Statistiques dans l’application",
   "week": "Historique de la semaine dans l’application",
   "history": "Consulter l’historique du tableau de bord",
@@ -99,5 +99,10 @@
   "limits": "Dans la mesure permise par la loi, je décline toute responsabilité pour les dommages résultant de l’installation ou de l’utilisation du logiciel.",
   "rights": "La responsabilité légale en cas de faute intentionnelle ou lourde, d’atteinte à la vie, à l’intégrité physique ou à la santé reste entière. Les autres dispositions impératives en matière de responsabilité restent applicables.",
   "contactHeading": "Une demande personnelle",
-  "contact": "Si vous remarquez sur ce site un élément susceptible de contrevenir à la loi ou de porter atteinte aux droits d’autrui, je vous serais reconnaissant de me contacter directement en premier lieu. J’examinerai rapidement votre signalement et ferai de mon mieux pour remédier à tout problème avéré. J’espère que nous pourrons trouver ensemble une solution simple."
+  "contact": "Si vous remarquez sur ce site un élément susceptible de contrevenir à la loi ou de porter atteinte aux droits d’autrui, je vous serais reconnaissant de me contacter directement en premier lieu. J’examinerai rapidement votre signalement et ferai de mon mieux pour remédier à tout problème avéré. J’espère que nous pourrons trouver ensemble une solution simple.",
+  "onDevice": "Sur le chapelet lui-même",
+  "deviceHistory": "Mon téléphone peut rester dans ma poche. Sur Smart Rosary, je consulte l’historique de mes prières par jour, semaine, mois ou année. Les parties hachurées indiquent quand j’ai prié à une intention particulière.",
+  "historyAlt": "Historique de la semaine sur Smart Rosary avec des barres colorées et des hachures pour les prières avec intention.",
+  "historyCaption": "Historique sur Smart Rosary · Exemple sur une semaine",
+  "inApp": "Un aperçu de l’application"
 }

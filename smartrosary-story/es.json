@@ -90,7 +90,7 @@
   "editor": "Añadir una intención en el panel",
   "check": "¿Ya he rezado por esto hoy?",
   "busy": "Después de un día de mucho estrés recuerdo que quería rezar. ¿Pero lo hice? Mi pulsera de actividad me dice cuántos kilómetros he caminado. A veces me viene bien una ayuda así para la oración.",
-  "tracker": "Las estadísticas muestran cuánto he rezado. En el historial puedo consultar si hoy se ha registrado una oración con intención. Cuál era esa intención todavía tengo que recordarlo yo.",
+  "tracker": "En la pantalla más grande también veo cuánto tiempo he dedicado a la oración y puedo revisar los registros de hoy. El historial no indica qué intención elegí. Eso todavía tengo que recordarlo yo.",
   "stats": "Estadísticas en la aplicación",
   "week": "Historial semanal en la aplicación",
   "history": "Ver el historial en el panel",
@@ -99,5 +99,10 @@
   "limits": "En la medida en que la ley lo permita, queda excluida mi responsabilidad por los daños derivados de la instalación o del uso del software.",
   "rights": "Se mantiene la responsabilidad legal por dolo o negligencia grave y por daños a la vida, la integridad física o la salud. Las demás normas imperativas sobre responsabilidad siguen siendo aplicables.",
   "contactHeading": "Una petición personal",
-  "contact": "Si observáis algo en este sitio que pueda infringir la ley o vulnerar los derechos de terceros, os agradecería que primero os pusierais en contacto conmigo directamente. Revisaré el aviso cuanto antes y haré lo que esté en mi mano para corregir cualquier problema justificado. Me gustaría que encontráramos juntos una solución sencilla."
+  "contact": "Si observáis algo en este sitio que pueda infringir la ley o vulnerar los derechos de terceros, os agradecería que primero os pusierais en contacto conmigo directamente. Revisaré el aviso cuanto antes y haré lo que esté en mi mano para corregir cualquier problema justificado. Me gustaría que encontráramos juntos una solución sencilla.",
+  "onDevice": "En el propio rosario",
+  "deviceHistory": "El móvil puede quedarse en el bolsillo. En Smart Rosary consulto mi historial de oración por día, semana, mes o año. Las franjas rayadas me muestran cuándo recé con una intención especial.",
+  "historyAlt": "Historial semanal en Smart Rosary con barras de colores y zonas rayadas para las oraciones con intención.",
+  "historyCaption": "Historial de oración en Smart Rosary · Semana de ejemplo",
+  "inApp": "Un vistazo a la aplicación"
 }

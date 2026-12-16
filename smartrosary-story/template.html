@@ -101,13 +101,33 @@
     <p>{{copy.exampleText}}</p>
   </div>
 </section>
-<section class="row" id="statistik">
-  <div class="app-views">{{screens}}</div>
-  <div>
-    <h2>{{copy.check}}</h2>
-    <p>{{copy.busy}}</p>
-    <p>{{copy.tracker}}</p>
-    <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#historyEditorTitle">{{copy.history}} ↗</a></p>
+<section id="statistik" aria-labelledby="history-question">
+  <div class="row device-history">
+    <div>
+      <p class="over">{{copy.onDevice}}</p>
+      <h2 id="history-question">{{copy.check}}</h2>
+      <p>{{copy.busy}}</p>
+      <p>{{copy.deviceHistory}}</p>
+    </div>
+    <figure>
+      <div class="rosary-stage" data-shape="landscape">
+        <div class="rosary-case">
+          <i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i>
+          <div class="rosary-glass">
+            <img src="design/about/history-{{lang}}.webp" width="448" height="368" loading="lazy" alt="{{copy.historyAlt}}">
+          </div>
+        </div>
+      </div>
+      <figcaption>{{copy.historyCaption}}</figcaption>
+    </figure>
+  </div>
+  <div class="row app-history">
+    <div class="app-views">{{screens}}</div>
+    <div>
+      <h3>{{copy.inApp}}</h3>
+      <p>{{copy.tracker}}</p>
+      <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#historyEditorTitle">{{copy.history}} ↗</a></p>
+    </div>
   </div>
 </section>
 <div class="band"><section class="row" id="motiv"><div>

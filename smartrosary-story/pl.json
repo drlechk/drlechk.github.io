@@ -90,7 +90,7 @@
   "editor": "Dodaj intencję w panelu",
   "check": "Czy już dziś się w tej intencji modliłem?",
   "busy": "Po stresującym dniu pamiętam, że chciałem się pomodlić. Ale czy to zrobiłem? Wieczorem zegarek sportowy pokazuje, ile kilometrów przeszedłem. Przy modlitwie też przydaje mi się taka pomoc dla pamięci.",
-  "tracker": "Statystyki pokazują, ile się modliłem. W historii mogę sprawdzić, czy dziś zapisała się modlitwa z intencją. Która to była intencja, muszę jednak pamiętać sam.",
+  "tracker": "Na większym ekranie widzę też, ile czasu w sumie poświęciłem na modlitwę. Mogę przyjrzeć się dzisiejszym wpisom. Historia nie podaje jednak, którą konkretnie intencję wybrałem. To nadal muszę pamiętać sam.",
   "stats": "Statystyki modlitwy w aplikacji",
   "week": "Historia tygodnia w aplikacji",
   "history": "Otwórz historię w panelu",
@@ -99,5 +99,10 @@
   "limits": "W zakresie dozwolonym przez prawo wyłączam swoją odpowiedzialność za szkody wynikające z instalacji lub użytkowania oprogramowania.",
   "rights": "Bez zmian pozostaje ustawowa odpowiedzialność za działanie umyślne, rażące niedbalstwo, utratę życia, uszkodzenie ciała lub rozstrój zdrowia. Pozostałe bezwzględnie obowiązujące przepisy o odpowiedzialności również pozostają w mocy.",
   "contactHeading": "Osobista prośba",
-  "contact": "Jeśli zauważycie na tej stronie coś, co może naruszać przepisy prawa lub prawa innych osób, proszę, skontaktujcie się najpierw bezpośrednio ze mną. Niezwłocznie sprawdzę zgłoszenie i w miarę możliwości usunę stwierdzone nieprawidłowości. Będzie mi miło, jeśli wspólnie znajdziemy proste rozwiązanie."
+  "contact": "Jeśli zauważycie na tej stronie coś, co może naruszać przepisy prawa lub prawa innych osób, proszę, skontaktujcie się najpierw bezpośrednio ze mną. Niezwłocznie sprawdzę zgłoszenie i w miarę możliwości usunę stwierdzone nieprawidłowości. Będzie mi miło, jeśli wspólnie znajdziemy proste rozwiązanie.",
+  "onDevice": "Bezpośrednio na różańcu",
+  "deviceHistory": "Telefon może zostać w kieszeni. Na Smart Rosary widzę historię modlitwy z wybranego dnia, tygodnia, miesiąca lub roku. Zakreskowane części słupków pokazują, kiedy modliłem się w szczególnej intencji.",
+  "historyAlt": "Historia tygodnia na Smart Rosary. Zakreskowane części kolorowych słupków oznaczają modlitwę z intencją.",
+  "historyCaption": "Historia modlitwy na Smart Rosary · Przykładowy tydzień",
+  "inApp": "Spojrzenie na aplikację"
 }

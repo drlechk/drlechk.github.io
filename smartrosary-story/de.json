@@ -90,7 +90,7 @@
   "editor": "Intention im Dashboard eintragen",
   "check": "Habe ich heute schon dafür gebetet?",
   "busy": "Nach einem stressigen Tag weiß ich manchmal genau, dass ich beten wollte. Aber habe ich es auch getan? Mein Fitnesstracker verrät mir abends, wie viele Kilometer ich gelaufen bin. Fürs Beten wünsche ich mir manchmal eine ähnliche Gedächtnisstütze.",
-  "tracker": "In der Statistik sehe ich, wie viel ich gebetet habe. Im Verlauf kann ich für heute nachsehen, ob ein Gebet mit einer Intention erfasst wurde. Welches Anliegen es war, steht dort allerdings nicht. Daran muss ich mich immer noch selbst erinnern.",
+  "tracker": "Auf dem größeren Bildschirm sehe ich auch, wie viel Zeit ich insgesamt mit dem Beten verbracht habe. Im Verlauf kann ich den heutigen Tag genauer anschauen. Welches konkrete Anliegen es war, steht dort allerdings nicht. Daran muss ich mich immer noch selbst erinnern.",
   "stats": "Gebetsstatistik in der App",
   "week": "Wochenverlauf in der App",
   "history": "Verlauf im Dashboard öffnen",
@@ -99,5 +99,10 @@
   "limits": "Soweit gesetzlich zulässig, ist meine Haftung für Schäden ausgeschlossen, die durch die Installation oder Nutzung der Software entstehen.",
   "rights": "Die gesetzliche Haftung für Vorsatz und grobe Fahrlässigkeit, für Schäden an Leben, Körper oder Gesundheit sowie sonstige zwingende gesetzliche Haftungsvorschriften bleiben unberührt.",
   "contactHeading": "Eine persönliche Bitte",
-  "contact": "Sollte euch auf dieser Website etwas auffallen, das möglicherweise gesetzliche Bestimmungen oder Rechte Dritter verletzt, bitte ich euch herzlich, mich zunächst direkt zu kontaktieren. Ich werde den Hinweis zeitnah prüfen und berechtigte Beanstandungen im Rahmen meiner Möglichkeiten beheben. Ich würde mich freuen, wenn wir auf diesem Wege gemeinsam eine unkomplizierte Lösung finden könnten."
+  "contact": "Sollte euch auf dieser Website etwas auffallen, das möglicherweise gesetzliche Bestimmungen oder Rechte Dritter verletzt, bitte ich euch herzlich, mich zunächst direkt zu kontaktieren. Ich werde den Hinweis zeitnah prüfen und berechtigte Beanstandungen im Rahmen meiner Möglichkeiten beheben. Ich würde mich freuen, wenn wir auf diesem Wege gemeinsam eine unkomplizierte Lösung finden könnten.",
+  "onDevice": "Direkt auf dem Rosenkranz",
+  "deviceHistory": "Dafür kann das Handy in der Tasche bleiben. Auf dem Smart Rosary sehe ich meinen Gebetsverlauf für einen Tag, eine Woche, einen Monat oder ein Jahr. Die schraffierten Abschnitte zeigen mir, wann ich mit einem besonderen Anliegen gebetet habe.",
+  "historyAlt": "Wochenverlauf auf dem Smart Rosary mit farbigen Balken und schraffierten Abschnitten für Gebete mit Intention.",
+  "historyCaption": "Gebetsverlauf auf dem Smart Rosary · Beispielwoche",
+  "inApp": "Ein Blick in die App"
 }

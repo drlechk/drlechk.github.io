@@ -173,3 +173,12 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
 .app-views img{width:100%;border-radius:8% / 4%;box-shadow:0 12px 30px #09284c20}
 @media(max-width:900px){.app-views{order:2}}
 @media(max-width:380px){header .bar{width:95%;gap:5px}}
+
+.device-history figure{margin:0}
+.device-history .rosary-stage{--d:min(98cqw,416px)}
+.device-history figcaption{margin-top:22px}
+.app-history{margin-top:clamp(36px,6vw,72px)}
+@media(min-width:901px){
+  .device-history figure{grid-area:1/1}
+  .device-history>div{grid-area:1/2}
+}

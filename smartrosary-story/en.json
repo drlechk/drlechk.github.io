@@ -90,7 +90,7 @@
   "editor": "Add an intention in the dashboard",
   "check": "Have I prayed for that today?",
   "busy": "After a hectic day, I remember meaning to pray. But did I actually do it? My fitness tracker tells me how many miles I walked. Sometimes I’d like a similar little reminder for prayer.",
-  "tracker": "Statistics show how much I’ve prayed. I can check today’s history for a prayer recorded with an intention. It doesn’t say which intention, so that part is still up to my memory.",
+  "tracker": "On the larger screen I can also see how much time I’ve spent praying and take a closer look at today’s entries. The history doesn’t say which intention I chose. That part is still up to my memory.",
   "stats": "Prayer statistics in the app",
   "week": "Weekly history in the app",
   "history": "Open history in the dashboard",
@@ -99,5 +99,10 @@
   "limits": "To the extent permitted by law, I exclude liability for damage arising from the installation or use of the software.",
   "rights": "Statutory liability for intentional misconduct, gross negligence, death, personal injury or harm to health remains unaffected, as do all other mandatory rules on liability.",
   "contactHeading": "A personal request",
-  "contact": "If you notice anything on this website that may violate the law or someone else’s rights, please contact me directly first. I’ll look into it promptly and do what I can to put things right where the concern is justified. I’d be grateful if we could find a straightforward solution together."
+  "contact": "If you notice anything on this website that may violate the law or someone else’s rights, please contact me directly first. I’ll look into it promptly and do what I can to put things right where the concern is justified. I’d be grateful if we could find a straightforward solution together.",
+  "onDevice": "On the rosary itself",
+  "deviceHistory": "My phone can stay in my pocket. Smart Rosary shows my prayer history by day, week, month or year. The striped sections tell me when I prayed with a particular intention.",
+  "historyAlt": "Weekly history on Smart Rosary with coloured bars and striped sections for prayers with an intention.",
+  "historyCaption": "Prayer history on Smart Rosary · Sample week",
+  "inApp": "A look inside the app"
 }
