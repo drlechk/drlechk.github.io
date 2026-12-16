@@ -85,8 +85,38 @@
   "top": "Voltar ao início ↑",
   "language": "Idioma",
   "spontaneous": "Às vezes surge uma intenção de repente",
-  "exampleTitle": "O exame de amanhã",
-  "exampleText": "Senhor, dá calma e confiança aos meus alunos. Ajuda-os a recordar o que aprenderam.",
+  "privacy": "Privacidade",
+  "prayerExamples": "Exemplos de intenções",
+  "prayerPrev": "Intenção anterior",
+  "prayerPause": "Pausar a apresentação",
+  "prayerPlay": "Iniciar a apresentação",
+  "prayerNext": "Intenção seguinte",
+  "prayers": [
+    [
+      "O exame de amanhã",
+      "Senhor, dá calma e confiança aos meus alunos. Ajuda-os a recordar o que aprenderam."
+    ],
+    [
+      "Pela Ana e pelo José",
+      "Senhor, dá à Ana e ao José o descanso eterno. Que a tua luz brilhe sobre eles e console quem sente a sua falta."
+    ],
+    [
+      "Antes da operação",
+      "Jesus, fica amanhã com o Paulo durante a operação. Guia as mãos de quem cuida dele."
+    ],
+    [
+      "Depois de uma discussão",
+      "Senhor, ajuda-me a dar o primeiro passo para me reconciliar com o meu irmão e a ouvi-lo de verdade."
+    ],
+    [
+      "Pela minha vizinha",
+      "Senhor, tu sabes o silêncio que agora reina em casa da senhora Weber. Dá-me coragem para lhe bater à porta hoje."
+    ],
+    [
+      "Obrigado pela Emília",
+      "Meu Deus, obrigado pela pequena Emília. Acompanha os seus pais e dá-lhes forças depois das noites em branco."
+    ]
+  ],
   "addText": "Se alguém me pedir uma oração à noite, posso acrescentá-la logo. Abro no editor a lista do meu terço e acrescento um título e a oração. Confirmo a lista toda, pois o envio substitui a anterior. Posso então escolher a nova intenção no terço e rezar de imediato.",
   "editor": "Acrescentar uma intenção no painel",
   "check": "Já rezei por esta intenção hoje?",

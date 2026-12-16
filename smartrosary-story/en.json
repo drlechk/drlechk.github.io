@@ -85,8 +85,38 @@
   "top": "Back to top ↑",
   "language": "Language",
   "spontaneous": "Sometimes an intention comes up out of the blue",
-  "exampleTitle": "Tomorrow’s exam",
-  "exampleText": "Lord, give my students peace and confidence. Help them remember what they’ve learned.",
+  "privacy": "Privacy",
+  "prayerExamples": "Sample intentions",
+  "prayerPrev": "Previous intention",
+  "prayerPause": "Pause slideshow",
+  "prayerPlay": "Start slideshow",
+  "prayerNext": "Next intention",
+  "prayers": [
+    [
+      "Tomorrow’s exam",
+      "Lord, give my students peace and confidence. Help them remember what they’ve learned."
+    ],
+    [
+      "For Anna and Joseph",
+      "Lord, grant Anna and Joseph eternal rest. Let your light shine upon them and comfort those who miss them."
+    ],
+    [
+      "Before surgery",
+      "Jesus, stay with Paul during his operation tomorrow. Guide the hands of those who care for him."
+    ],
+    [
+      "After an argument",
+      "Lord, help me take the first step towards my brother and really listen to him."
+    ],
+    [
+      "For my neighbour",
+      "God, you know how quiet Mrs Weber’s home has become. Give me the courage to knock on her door today."
+    ],
+    [
+      "Thank you for Emilia",
+      "Dear God, thank you for baby Emilia. Stay close to her parents and give them strength through the sleepless nights."
+    ]
+  ],
   "addText": "If someone asks me for a prayer in the evening, I can add it straight away. I open the current list from my rosary in the editor and add a title and prayer. I check the whole list because sending it replaces the previous one. Then I can select the new intention on the rosary and pray for it immediately.",
   "editor": "Add an intention in the dashboard",
   "check": "Have I prayed for that today?",

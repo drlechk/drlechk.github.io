@@ -85,8 +85,38 @@
   "top": "Nach oben ↑",
   "language": "Sprache",
   "spontaneous": "Manchmal kommt ein Anliegen ganz spontan",
-  "exampleTitle": "Morgen ist Prüfung",
-  "exampleText": "Herr, schenke meinen Studierenden Ruhe und Vertrauen. Lass sie sich daran erinnern, was sie gelernt haben.",
+  "privacy": "Datenschutz",
+  "prayerExamples": "Beispielanliegen",
+  "prayerPrev": "Vorheriges Anliegen",
+  "prayerPause": "Automatischen Wechsel pausieren",
+  "prayerPlay": "Automatischen Wechsel starten",
+  "prayerNext": "Nächstes Anliegen",
+  "prayers": [
+    [
+      "Morgen ist Prüfung",
+      "Herr, schenke meinen Studierenden Ruhe und Vertrauen. Lass sie sich daran erinnern, was sie gelernt haben."
+    ],
+    [
+      "Für Anna und Josef",
+      "Herr, schenke Anna und Josef die ewige Ruhe. Lass dein Licht über ihnen leuchten und tröste alle, die sie vermissen."
+    ],
+    [
+      "Vor der Operation",
+      "Jesus, bleib morgen bei Paul, wenn er operiert wird. Führe die Hände derer, die ihn behandeln."
+    ],
+    [
+      "Nach dem Streit",
+      "Herr, hilf mir, den ersten Schritt auf meinen Bruder zuzugehen und ihm wirklich zuzuhören."
+    ],
+    [
+      "Für meine Nachbarin",
+      "Gott, du weißt, wie still es bei Frau Weber geworden ist. Gib mir den Mut, heute bei ihr zu klingeln."
+    ],
+    [
+      "Danke für Emilia",
+      "Guter Gott, danke für die kleine Emilia. Begleite ihre Eltern und schenke ihnen Kraft für die kurzen Nächte."
+    ]
+  ],
   "addText": "Wenn mich abends noch jemand um ein Gebet bittet, kann ich das Anliegen gleich eintragen. Im Editor öffne ich die aktuelle Liste meines Rosenkranzes und ergänze Titel und Gebet. Ich prüfe die ganze Liste, weil sie beim Übertragen die bisherige ersetzt. Danach kann ich das neue Anliegen sofort am Gerät auswählen und dafür beten.",
   "editor": "Intention im Dashboard eintragen",
   "check": "Habe ich heute schon dafür gebetet?",

@@ -85,8 +85,38 @@
   "top": "Retour en haut ↑",
   "language": "Langue",
   "spontaneous": "Parfois une intention arrive à l’improviste",
-  "exampleTitle": "L’examen de demain",
-  "exampleText": "Seigneur, donne à mes étudiants calme et confiance. Aide-les à se souvenir de ce qu’ils ont appris.",
+  "privacy": "Confidentialité",
+  "prayerExamples": "Exemples d’intentions",
+  "prayerPrev": "Intention précédente",
+  "prayerPause": "Mettre le diaporama en pause",
+  "prayerPlay": "Démarrer le diaporama",
+  "prayerNext": "Intention suivante",
+  "prayers": [
+    [
+      "L’examen de demain",
+      "Seigneur, donne à mes étudiants calme et confiance. Aide-les à se souvenir de ce qu’ils ont appris."
+    ],
+    [
+      "Pour Anne et Joseph",
+      "Seigneur, donne à Anne et à Joseph le repos éternel. Que ta lumière brille sur eux et console ceux à qui ils manquent."
+    ],
+    [
+      "Avant l’opération",
+      "Jésus, reste auprès de Paul pendant son opération demain. Guide les mains de ceux qui le soignent."
+    ],
+    [
+      "Après une dispute",
+      "Seigneur, aide-moi à faire le premier pas vers mon frère et à l’écouter vraiment."
+    ],
+    [
+      "Pour ma voisine",
+      "Seigneur, tu sais combien la maison de Mme Weber est devenue silencieuse. Donne-moi le courage de frapper à sa porte aujourd’hui."
+    ],
+    [
+      "Merci pour Émilie",
+      "Mon Dieu, merci pour la petite Émilie. Reste auprès de ses parents et donne-leur des forces après les nuits sans sommeil."
+    ]
+  ],
   "addText": "Si quelqu’un me demande une prière le soir, je peux l’ajouter aussitôt. J’ouvre dans l’éditeur la liste de mon chapelet et je saisis le titre et la prière. Je vérifie toute la liste car son envoi remplace la précédente. Je peux ensuite choisir cette intention sur le chapelet et prier tout de suite.",
   "editor": "Ajouter une intention au tableau de bord",
   "check": "Ai-je déjà prié pour cela aujourd’hui ?",

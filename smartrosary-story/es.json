@@ -85,8 +85,38 @@
   "top": "Volver arriba ↑",
   "language": "Idioma",
   "spontaneous": "A veces surge una intención de repente",
-  "exampleTitle": "El examen de mañana",
-  "exampleText": "Señor, da calma y confianza a mis estudiantes. Ayúdales a recordar lo que han aprendido.",
+  "privacy": "Privacidad",
+  "prayerExamples": "Ejemplos de intenciones",
+  "prayerPrev": "Intención anterior",
+  "prayerPause": "Pausar la presentación",
+  "prayerPlay": "Iniciar la presentación",
+  "prayerNext": "Intención siguiente",
+  "prayers": [
+    [
+      "El examen de mañana",
+      "Señor, da calma y confianza a mis estudiantes. Ayúdales a recordar lo que han aprendido."
+    ],
+    [
+      "Por Ana y José",
+      "Señor, concede a Ana y a José el descanso eterno. Que tu luz brille sobre ellos y consuele a quienes los echan de menos."
+    ],
+    [
+      "Antes de la operación",
+      "Jesús, acompaña a Pablo mañana durante la operación. Guía las manos de quienes lo cuidan."
+    ],
+    [
+      "Después de discutir",
+      "Señor, ayúdame a dar el primer paso para acercarme a mi hermano y escucharlo de verdad."
+    ],
+    [
+      "Por mi vecina",
+      "Señor, tú sabes cuánto silencio hay ahora en casa de la señora Weber. Dame valor para llamar hoy a su puerta."
+    ],
+    [
+      "Gracias por Emilia",
+      "Dios mío, gracias por la pequeña Emilia. Acompaña a sus padres y dales fuerzas tras las noches en vela."
+    ]
+  ],
   "addText": "Si alguien me pide una oración por la noche, puedo añadirla enseguida. Abro en el editor la lista de mi rosario y añado un título y la oración. Reviso toda la lista porque al enviarla sustituye a la anterior. Ya puedo elegir la nueva intención en el rosario y rezar por ella.",
   "editor": "Añadir una intención en el panel",
   "check": "¿Ya he rezado por esto hoy?",

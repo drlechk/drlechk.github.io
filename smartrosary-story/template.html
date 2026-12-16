@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="{{lang}}" data-site="landing-page" id="anfang"{{locale}}>
 <head>
+  <meta name="referrer" content="no-referrer">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- search:start --><!-- search:end -->
@@ -23,9 +24,9 @@
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
   <link rel="stylesheet" href="design/base.css">
-  <link rel="stylesheet" href="design/about.css?v=mast-1">
+  <link rel="stylesheet" href="design/about.css?v=prayers-1">
   <link rel="stylesheet" href="design/disclosure.css">
-  <script defer src="design/site.js?v=disclosure-1"></script>
+  <script defer src="design/site.js?v=gallery-2"></script>
 </head>
 <body>
 <header class="sr-mast">
@@ -100,11 +101,76 @@
     <p>{{copy.addText}}</p>
     <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#intentionsEditorTitle">{{copy.editor}} ↗</a></p>
   </div>
-  <div class="prayer-card">
+  <div class="prayer-card" role="group" aria-label="{{copy.prayerExamples}}">
     <img src="favicon.svg" width="48" height="48" alt="">
-    <h3>{{copy.exampleTitle}}</h3>
-    <p>{{copy.exampleText}}</p>
+    <div class="prayer-index">{{copy.prayerExamples}} · <span>1 / {{prayerCount}}</span></div>
+    <div class="prayer-pages" aria-live="off" aria-atomic="true">{{prayers}}</div>
+    <div class="prayer-controls" hidden>
+      <button type="button" aria-label="{{copy.prayerPrev}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button type="button" data-play="{{copy.prayerPlay}}" data-pause="{{copy.prayerPause}}" aria-label="{{copy.prayerPlay}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/><path class="play" d="M6 4v16l14-8z"/></svg></button>
+      <button type="button" aria-label="{{copy.prayerNext}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
   </div>
+  <script>
+    (() => {
+      const card = document.querySelector('.prayer-card');
+      const pages = card.querySelector('.prayer-pages');
+      const slides = pages.children;
+      const controls = card.querySelector('.prayer-controls');
+      const [prev, toggle, next] = controls.children;
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let index = 0, paused = reduced.matches, visible = false, timer;
+      function schedule() {
+        clearTimeout(timer);
+        if (!paused && visible && !document.hidden) timer = setTimeout(() => move(1), 12000);
+      }
+      function pause(value) {
+        paused = value;
+        controls.toggleAttribute('data-paused', paused);
+        toggle.title = paused ? toggle.dataset.play : toggle.dataset.pause;
+        toggle.setAttribute('aria-label', toggle.title);
+        pages.setAttribute('aria-live', paused ? 'polite' : 'off');
+        schedule();
+      }
+      function move(delta, manual = false) {
+        if (manual) pause(true);
+        slides[index].setAttribute('aria-hidden', 'true');
+        index = (index + delta + slides.length) % slides.length;
+        slides[index].setAttribute('aria-hidden', 'false');
+        card.querySelector('.prayer-index span').textContent = (index + 1) + ' / ' + slides.length;
+        schedule();
+      }
+      prev.onclick = () => move(-1, true);
+      next.onclick = () => move(1, true);
+      toggle.onclick = () => pause(!paused);
+      card.addEventListener('keydown', event => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        event.preventDefault();
+        move(event.key === 'ArrowLeft' ? -1 : 1, true);
+      });
+      let touch;
+      pages.addEventListener('touchstart', event => {
+        touch = event.touches.length === 1 ? event.touches[0] : null;
+      }, {passive:true});
+      pages.addEventListener('touchend', event => {
+        if (!touch) return;
+        const end = event.changedTouches[0];
+        const dx = end.clientX - touch.clientX;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(end.clientY - touch.clientY)) move(dx < 0 ? 1 : -1, true);
+        touch = null;
+      }, {passive:true});
+      document.addEventListener('visibilitychange', schedule);
+      reduced.addEventListener('change', () => { if (reduced.matches) pause(true); });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([entry]) => {
+          visible = entry.intersectionRatio >= 0.45;
+          schedule();
+        }, {threshold:0.45}).observe(card);
+      } else visible = true;
+      pause(paused);
+      controls.hidden = false;
+    })();
+  </script>
 </section>
 <section id="statistik" aria-labelledby="history-question">
   <div class="row device-history">
@@ -203,6 +269,6 @@
 <p>{{copy.contact}}</p>
 <p><button type="button" data-show-email>{{copy.showEmail}}</button></p>
 </section></main>
-<footer><span>© 2026 SmartRosary and its contributors</span><a href="#hinweise">{{copy.legal}}</a><a href="https://github.com/drlechk/smartrosary/blob/main/LICENSE">{{copy.license}}</a><a href="#anfang">{{copy.top}}</a></footer>
+<footer><span>© 2026 SmartRosary and its contributors</span><a href="privacy-{{lang}}.html">{{copy.privacy}}</a><a href="#hinweise">{{copy.legal}}</a><a href="https://github.com/drlechk/smartrosary/blob/main/LICENSE">{{copy.license}}</a><a href="#anfang">{{copy.top}}</a></footer>
 </body>
 </html>
