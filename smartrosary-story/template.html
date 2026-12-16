@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="{{lang}}" data-site="landing-page" id="anfang"{{locale}}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- search:start --><!-- search:end -->
+  <script>
+    (() => {
+      const current = document.documentElement.dataset.locale;
+      let saved;
+      try { saved = localStorage.getItem('sr_lang'); } catch {}
+      const query = new URLSearchParams(location.search).get('lang');
+      const lang = [query, current, saved, navigator.language.split('-')[0]]
+        .find(code => ['pl','en','de','fr','es','pt'].includes(code)) || 'pl';
+      if (lang !== current) location.replace('about-' + lang + '.html' + location.hash);
+    })();
+  </script>
+  <link rel="icon" href="favicon.svg">
+  <script>
+    let mode;
+    try { mode = localStorage.getItem('dashboard-theme'); } catch {}
+    document.documentElement.dataset.srTheme = mode === 'dark' || mode === 'light' ? mode :
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="design/about.css">
+  <script defer src="design/site.js"></script>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand sr-home" href="https://drlechk.github.io/smartrosary/" aria-label="Smart Rosary"><img src="favicon.svg" alt="" width="42" height="42">Smart Rosary</a>
+  <button type="button" aria-label="Theme" id="sr-mode">☾</button>
+  <select id="lang" aria-label="{{copy.language}}">{{options}}</select>
+</div></header>
+<script>
+  document.getElementById('lang').addEventListener('change', event => {
+    const lang = event.target.value;
+    try { localStorage.setItem('sr_lang', lang); } catch {}
+    location.assign('about-' + lang + '.html' + location.hash);
+  });
+</script>
+<main>
+<section id="intro" class="row"><div>
+<p class="over">{{copy.about}}</p>
+<h1>{{copy.title}}</h1>
+<p>{{copy.joke}}</p>
+<p>{{copy.name}}</p>
+</div><figure class="photo"><img alt="{{copy.desk}}" src="design/about/werkbank.webp" width="1536" height="1024"></figure></section>
+<div class="band"><section class="row" id="gemeinde">
+<div><p class="over">{{copy.roots}}</p><h2>{{copy.origins}}</h2>
+<p>{{copy.poland}}</p>
+<p>{{copy.work}}</p>
+<p>{{copy.faith}}</p></div>
+<aside class="community"><img src="design/about/pmk.svg" alt="{{copy.parish}}"><h3 lang="pl">Polska Misja Katolicka<br>w Düsseldorfie</h3>
+<p>{{copy.visit}}</p>
+<div class="links"><a href="https://www.pmkduesseldorf.de/">{{copy.website}}</a><a href="https://www.facebook.com/pmk.duesseldorf">Facebook</a><a href="https://www.instagram.com/pmk_dus/">Instagram</a></div>
+</aside></section></div>
+<section id="idee" class="row"><figure class="photo exam"><img src="design/waveshare-exam.webp" width="1536" height="1024" alt="{{copy.exam}}"></figure>
+<div><p class="over">{{copy.beginning}}</p><h2>{{copy.hall}}</h2>
+<p>{{copy.students}}</p>
+<p>{{copy.discreet}}</p>
+<p>{{copy.engineer}}</p></div></section>
+<section class="row" id="reisen"><div>
+<p class="over">{{copy.travel}}</p><h2>{{copy.clouds}}</h2>
+<p>{{copy.conferences}}</p>
+<p>{{copy.pilot}}</p>
+<p>{{copy.train}}</p></div>
+<figure class="photo"><img src="design/about/flug.webp" width="1536" height="1024" alt="{{copy.flight}}"></figure></section>
+<div class="band"><section class="center" id="pause"><p class="over">{{copy.everyday}}</p><h2>{{copy.bead}}</h2>
+<p>{{copy.dropped}}</p>
+<p>{{copy.resume}}</p></section>
+</div>
+<section class="center" id="anliegen"><p class="over">{{copy.intentions}}</p><h2>{{copy.today}}</h2>
+<p>{{copy.whom}}</p>
+<p>{{copy.adoption}}</p>
+<p>{{copy.living}}</p>
+<p>{{copy.transfer}}</p>
+<p class="more">{{copy.catalogue}}</p>
+</section>
+<section id="beispiel">
+<div class="einsatz"><div>
+<p class="over">{{copy.example}}</p>
+<h3>{{copy.month}}</h3>
+<p>{{copy.choose}}</p>
+</div>
+<figure><img class="auswahl hell" src="design/about/auswahl.png" width="426" height="217" alt="{{copy.selection}}"><img class="auswahl dunkel" src="design/about/auswahl-dunkel.png" width="426" height="217" alt="{{copy.selection}}"></figure></div>
+<div class="folge">
+<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/duchowa.png" width="368" height="448" alt="{{copy.first}}"></div></div></div><figcaption>{{copy.firstLabel}}</figcaption></figure>
+<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/dezember.png" width="368" height="448" alt="{{copy.selected}}"></div></div></div><figcaption>{{copy.selectedLabel}}</figcaption></figure>
+<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/monatstext.png" width="368" height="448" alt="{{copy.prayer}}"></div></div></div><figcaption>{{copy.prayerLabel}}</figcaption></figure></div>
+<p class="sinn">{{copy.meaning}}</p>
+</section>
+<section class="row" id="intention">
+  <div>
+    <h2>{{copy.spontaneous}}</h2>
+    <p>{{copy.addText}}</p>
+    <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#intentionsEditorTitle">{{copy.editor}} ↗</a></p>
+  </div>
+  <div class="prayer-card">
+    <img src="favicon.svg" width="48" height="48" alt="">
+    <h3>{{copy.exampleTitle}}</h3>
+    <p>{{copy.exampleText}}</p>
+  </div>
+</section>
+<section class="row" id="statistik">
+  <div class="app-views">{{screens}}</div>
+  <div>
+    <h2>{{copy.check}}</h2>
+    <p>{{copy.busy}}</p>
+    <p>{{copy.tracker}}</p>
+    <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#historyEditorTitle">{{copy.history}} ↗</a></p>
+  </div>
+</section>
+<div class="band"><section class="row" id="motiv"><div>
+<p class="over">PMK Düsseldorf</p><h2>{{copy.parishHeading}}</h2>
+<p>{{copy.places}}</p>
+<p>{{copy.motif}}</p>
+<p>{{copy.dedication}}</p>
+</div><figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/pmk.png" width="368" height="448" alt="{{copy.wall}}"></div></div></div><figcaption>{{copy.wallLabel}}</figcaption></figure></section></div>
+<section class="center" id="geschenk"><p class="over">{{copy.cost}}</p>
+<h2>{{copy.gift}}</h2>
+<p>{{copy.money}}</p>
+<p>{{copy.device}}</p>
+<p>{{copy.terms}}</p>
+<p>{{copy.request}}</p></section>
+<section class="center" id="mitmachen">
+<p class="over">{{copy.invite}}</p>
+<h2>{{copy.together}}</h2>
+<p>{{copy.developers}}</p>
+<p>{{copy.ideas}}</p>
+<p>{{copy.languages}}</p>
+<p>{{copy.unity}}</p>
+<p class="more">{{copy.contribute}}</p>
+</section>
+<div class="band"><section id="danke">
+<img src="favicon.svg" alt="" width="62" height="62">
+<blockquote>{{copy.quote}}</blockquote>
+<p>{{copy.wish}}</p>
+<p>{{copy.blessing}}</p>
+<p class="signature">Lech Kolonko</p><small>{{copy.role}}</small>
+</section></div>
+<section id="hinweise" class="center" aria-labelledby="nutzung">
+<p class="over">{{copy.notes}}</p>
+<h2 id="nutzung">{{copy.legal}}</h2>
+<p>{{copy.project}}</p>
+<h3>{{copy.install}}</h3>
+<p>{{copy.backup}}</p>
+<p>{{copy.driving}}</p>
+<h3>{{copy.warranty}}</h3>
+<p>{{copy.guarantee}}</p>
+<h3>{{copy.support}}</h3>
+<p>{{copy.bugs}}</p>
+<h3>{{copy.liability}}</h3>
+<p>{{copy.purpose}}</p>
+<p>{{copy.risk}}</p>
+<p>{{copy.limits}}</p>
+<p>{{copy.rights}}</p>
+<h3 id="kontakt">{{copy.contactHeading}}</h3>
+<p>{{copy.contact}}</p>
+<p><a href="mailto:drlechko@gmail.com">drlechko@gmail.com</a></p>
+</section></main>
+<footer><span>© 2026 SmartRosary and its contributors</span><a href="#hinweise">{{copy.legal}}</a><a href="https://github.com/drlechk/smartrosary/blob/main/LICENSE">{{copy.license}}</a><a href="#anfang">{{copy.top}}</a></footer>
+</body>
+</html>
