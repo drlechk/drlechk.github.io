@@ -24,7 +24,7 @@
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
   <link rel="stylesheet" href="design/base.css">
-  <link rel="stylesheet" href="design/about.css?v=prayers-1">
+  <link rel="stylesheet" href="design/about.css?v=prayers-2">
   <link rel="stylesheet" href="design/disclosure.css">
   <script defer src="design/site.js?v=gallery-2"></script>
 </head>
@@ -77,8 +77,15 @@
 </div>
 <section class="center" id="anliegen"><p class="over">{{copy.intentions}}</p><h2>{{copy.today}}</h2>
 <p>{{copy.whom}}</p>
-<p>{{copy.adoption}}</p>
-<p>{{copy.living}}</p>
+<div class="prayer-art">
+  <figure><img src="design/about/dziecko.webp" width="466" height="466" loading="lazy" alt="{{copy.unbornAlt}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure>
+  <div><p>{{copy.adoption}}</p><p class="more">{{copy.adoptionApp}}</p></div>
+</div>
+<div class="prayer-art">
+  <figure><img src="design/about/zywy.webp" width="466" height="466" loading="lazy" alt="{{copy.livingAlt}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure>
+  <div><p>{{copy.living}}</p></div>
+</div>
+<p class="more">{{copy.prayerImages}}</p>
 <p>{{copy.transfer}}</p>
 <p class="more">{{copy.catalogue}}</p>
 </section>
@@ -88,7 +95,7 @@
 <h3>{{copy.month}}</h3>
 <p>{{copy.choose}}</p>
 </div>
-<figure><img class="auswahl hell" src="design/about/auswahl.png" width="426" height="217" alt="{{copy.selection}}"><img class="auswahl dunkel" src="design/about/auswahl-dunkel.png" width="426" height="217" alt="{{copy.selection}}"></figure></div>
+<figure><img class="auswahl hell" src="design/about/auswahl-{{lang}}.png"  alt="{{copy.selection}}"><img class="auswahl dunkel" src="design/about/auswahl-dunkel-{{lang}}.png"  alt="{{copy.selection}}"></figure></div>
 <div class="folge">
 <figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/duchowa.png" width="368" height="448" alt="{{copy.first}}"></div></div></div><figcaption>{{copy.firstLabel}}</figcaption></figure>
 <figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/dezember.png" width="368" height="448" alt="{{copy.selected}}"></div></div></div><figcaption>{{copy.selectedLabel}}</figcaption></figure>
