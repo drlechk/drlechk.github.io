@@ -32,7 +32,7 @@ h1+p{font:400 clamp(20px,2.1vw,26px)/1.42 var(--serif);color:var(--ink)}
 .links{margin-top:16px;justify-content:center;flex-wrap:wrap;gap:9px 20px;font-size:14px}
 .links a{display:inline-flex;align-items:center;gap:5px}
 .links a:after{content:'↗';font:16px system-ui}
-.exam:before{content:'';position:absolute;z-index:1;left:37.83%;top:45.9%;width:8.92%;height:18.55%;border-radius:20% / 15%;background:var(--display) center/100% 100%}
+.exam:before{content:'';position:absolute;z-index:1;background:var(--display) center/100% 100%}
 #reisen{padding-top:0}
 .center{width:min(90%,710px);margin:auto}
 #ki{border-bottom:1px solid var(--line)}

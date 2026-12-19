@@ -23,8 +23,8 @@
     document.documentElement.dataset.srTheme = mode === 'dark' || mode === 'light' ? mode :
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="design/base.css">
-  <link rel="stylesheet" href="design/about.css?v=prayers-2">
+  <link rel="stylesheet" href="design/base.css?v=exam-1">
+  <link rel="stylesheet" href="design/about.css?v=exam-1">
   <link rel="stylesheet" href="design/disclosure.css">
   <script defer src="design/site.js?v=gallery-2"></script>
 </head>
@@ -60,7 +60,7 @@
 <p>{{copy.visit}}</p>
 <div class="links"><a href="https://www.pmkduesseldorf.de/">{{copy.website}}</a><a href="https://www.facebook.com/pmk.duesseldorf">Facebook</a><a href="https://www.instagram.com/pmk_dus/">Instagram</a></div>
 </aside></section></div>
-<section id="idee" class="row"><figure class="photo exam"><img src="design/waveshare-exam.webp" width="1536" height="1024" alt="{{copy.exam}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure>
+<section id="idee" class="row"><figure class="photo exam sr-photo--exam"><img src="{{examImage}}" width="1536" height="1024" alt="{{copy.exam}}"><span class="sr-ai" role="img" aria-label="{{copy.aiDescription}}" title="{{copy.aiDescription}}">{{copy.aiBadge}}</span></figure>
 <div><p class="over">{{copy.beginning}}</p><h2>{{copy.hall}}</h2>
 <p>{{copy.students}}</p>
 <p>{{copy.discreet}}</p>
