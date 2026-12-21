@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://drlechk.github.io/smartrosary/</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/pl.html</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/en.html</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
@@ -28,13 +28,37 @@
   <url><loc>https://drlechk.github.io/smartrosary/about-fr.html</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/werkbank.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/flug.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/about-es.html</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/werkbank.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/flug.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/about-pt.html</loc><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/werkbank.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/about/flug.webp</image:loc></image:image></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-en.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-de.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-pl.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-fr.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-es.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-pt.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-it.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide-la.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-en.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-de.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-pl.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-fr.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-es.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-pt.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-it.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard-la.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-en.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-de.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-pl.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-fr.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-es.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-pt.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-it.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion-la.html</loc></url>
+  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion.html</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-howto/howto/010_onoff.html</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-howto/howto/011_charging.html</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-howto/howto/020_nav.html</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-howto/howto/030_praying.html</loc></url>
-  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/guide.html</loc></url>
-  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/dashboard.html</loc></url>
-  <url><loc>https://drlechk.github.io/smartrosary-howto/howto/companion.html</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-web-installer/</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-dashboard/</loc></url>
   <url><loc>https://drlechk.github.io/smartrosary-audio/</loc></url>
