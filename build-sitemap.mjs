@@ -17,11 +17,28 @@ const guide = process.argv[3] ? await readFile(process.argv[3], 'utf8') :
   });
 const help = [...guide.matchAll(/<url>[\s\S]*?<\/url>/g)].map(m => m[0]);
 if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error('Unexpected handbook sitemap');
-entries.unshift('<url><loc>' + host + '</loc></url>');
-entries.push(...help);
-const projects = ['web-installer','dashboard','audio','intentions','history-editor','intentions-editor'];
-for (const path of projects.map(p => p + '/')) {
-  entries.push('<url><loc>' + host + 'smartrosary-' + path + '</loc></url>');
+// Dates of substantive changes to the site and standalone tools. The two
+// imported sitemaps already carry their own per-page content dates.
+const modified = {
+  '': '2026-12-16',
+  'smartrosary-web-installer/': '2026-12-23',
+  'smartrosary-dashboard/': '2026-12-23',
+  'smartrosary-audio/': '2026-12-16',
+  'smartrosary-intentions/': '2026-12-20',
+  'smartrosary-history-editor/': '2026-12-21',
+  'smartrosary-intentions-editor/': '2026-12-21'
+};
+const [home,...tools] = Object.entries(modified).map(([path,date]) =>
+  '<url><loc>'+host+path+'</loc><lastmod>'+date+'</lastmod></url>');
+entries.unshift(home);
+entries.push(...help,...tools);
+for (const entry of entries) {
+  const dates = [...entry.matchAll(/<lastmod>(.*?)<\/lastmod>/g)];
+  const date = dates[0]?.[1];
+  if (dates.length !== 1 || !Number.isFinite(Date.parse(date)) ||
+      new Date(date).toISOString().slice(0,10) !== date || Date.parse(date) > Date.now()) {
+    throw Error('Missing or invalid content date for ' + entry.match(/<loc>(.*?)<\/loc>/)?.[1]);
+  }
 }
 const urls = entries.map(e => e.match(/<loc>(.*?)<\/loc>/)[1]);
 if (new Set(urls).size !== urls.length) throw Error('Duplicate URL');
