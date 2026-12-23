@@ -17,6 +17,7 @@ const guide = process.argv[3] ? await readFile(process.argv[3], 'utf8') :
   });
 const help = [...guide.matchAll(/<url>[\s\S]*?<\/url>/g)].map(m => m[0]);
 if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error('Unexpected handbook sitemap');
+entries.unshift('<url><loc>' + host + '</loc></url>');
 entries.push(...help);
 const projects = ['web-installer','dashboard','audio','intentions','history-editor','intentions-editor'];
 for (const path of projects.map(p => p + '/')) {
