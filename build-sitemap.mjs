@@ -26,7 +26,7 @@ const modified = {
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
   'smartrosary-history-editor/': '2026-12-21',
-  'smartrosary-intentions-editor/': '2026-12-21'
+  'smartrosary-intentions-editor/': '2026-12-23'
 };
 const [home,...tools] = Object.entries(modified).map(([path,date]) =>
   '<url><loc>'+host+path+'</loc><lastmod>'+date+'</lastmod></url>');
