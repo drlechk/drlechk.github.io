@@ -21,12 +21,12 @@ if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error
 // imported sitemaps already carry their own per-page content dates.
 const modified = {
   '': '2026-12-16',
-  'smartrosary-web-installer/': '2026-12-23',
-  'smartrosary-dashboard/': '2026-12-23',
+  'smartrosary-web-installer/': '2026-12-24',
+  'smartrosary-dashboard/': '2026-12-24',
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
   'smartrosary-history-editor/': '2026-12-21',
-  'smartrosary-intentions-editor/': '2026-12-23'
+  'smartrosary-intentions-editor/': '2026-12-24'
 };
 const [home,...tools] = Object.entries(modified).map(([path,date]) =>
   '<url><loc>'+host+path+'</loc><lastmod>'+date+'</lastmod></url>');
