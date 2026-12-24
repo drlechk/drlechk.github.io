@@ -28,6 +28,8 @@ h1+p{font:400 clamp(20px,2.1vw,26px)/1.42 var(--serif);color:var(--ink)}
 #gemeinde{grid-template-columns:1.14fr 1fr}
 .community{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 0 0 10%;border-left:1px solid var(--line)}
 .community img{width:176px;margin:-20px 0 0}
+.parish-translation{font-size:14px;line-height:1.45;margin-top:8px;color:var(--body);text-wrap:balance}
+html:lang(pl) .parish-translation{display:none}
 .community p{font-size:15px;max-width:385px}
 .links{margin-top:16px;justify-content:center;flex-wrap:wrap;gap:9px 20px;font-size:14px}
 .links a{display:inline-flex;align-items:center;gap:5px}
