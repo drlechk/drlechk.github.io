@@ -21,7 +21,7 @@ if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error
 // imported sitemaps already carry their own per-page content dates.
 const modified = {
   '': '2026-12-16',
-  'smartrosary-web-installer/': '2026-12-24',
+  'smartrosary-web-installer/': '2026-12-25',
   'smartrosary-dashboard/': '2026-12-24',
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
