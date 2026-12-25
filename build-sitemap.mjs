@@ -22,7 +22,7 @@ if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error
 const modified = {
   '': '2026-12-16',
   'smartrosary-web-installer/': '2026-12-25',
-  'smartrosary-dashboard/': '2026-12-24',
+  'smartrosary-dashboard/': '2026-12-25',
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
   'smartrosary-history-editor/': '2026-12-21',
