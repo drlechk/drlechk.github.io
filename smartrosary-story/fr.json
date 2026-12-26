@@ -37,22 +37,21 @@
   "adoptionApp": "Pour vous accompagner pendant ces neuf mois, l’application <a href=\"https://adoptujzycie.pl/\" hreflang=\"pl\" lang=\"pl\" rel=\"noreferrer\">Adoptuj Życie</a> vous rappelle de prier chaque jour et vous montre comment l’enfant grandit dans le ventre de sa mère.",
   "prayerImages": "Vous trouverez ces deux images dans la galerie de fonds, sous « Autres ». La prière d’adoption spirituelle est disponible en huit langues.",
   "adoption": "En m’engageant dans <a href=\"https://centrumzawierzenia.jasnagora.pl/dziela/duchowa-adopcja-dziecka-poczetego/\" hreflang=\"pl\">l’adoption spirituelle d’un enfant à naître</a>, je prie pour un enfant que je ne connais pas et dont la vie est menacée par un avortement. Pendant neuf mois, je récite chaque jour une dizaine du chapelet en méditant un mystère de la vie de Jésus et de Marie. Dans la prière pour cet enfant, je demande aussi à Jésus de donner à ses parents l’amour et le courage de l’accueillir.",
-  "living": "Dans le <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Rosaire vivant</a>, chacun prie une dizaine par jour en méditant un mystère. Même à des milliers de kilomètres de Düsseldorf, je me sens uni aux autres.",
+  "living": "Dans notre paroisse, nous prions ensemble le <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Rosaire vivant</a>. Chacun prend en charge une dizaine et médite l’un des vingt mystères. Ensemble, nous récitons ainsi chaque jour un rosaire complet pour l’intention de prière du pape publiée chaque mois par le Vatican.",
   "transfer": "Dans <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=fr#usbBox\">l’installateur</a>, je sélectionne la prière d’adoption spirituelle et les intentions mensuelles sous « Intentions ». Ensuite, je peux les lire sur mon chapelet sans téléphone ni connexion internet.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=fr\">Lire la prière et les intentions mensuelles ↗</a>",
-  "example": "Dans notre paroisse",
+  "example": "Rosaire vivant",
   "firstLabel": "Adoption spirituelle",
   "calendar": {
     "intentionLanguage": "Langue",
     "usbIntentions": "Intentions",
     "intentionsSelected": "{count} / 32 intentions sélectionnées. Elles seront transférées ensemble.",
-    "heading": "L’intention du mois de {month}",
-    "choose": "Je garde sur mon chapelet la prière d’adoption spirituelle et les douze intentions mensuelles de {year}. Je choisis « {title} ». Dans cet exemple, je prie la dizaine « {mystery} » et je médite le mystère « {name} ».",
-    "missing": "Les intentions pour {year} ne sont pas encore disponibles. La prière d’adoption spirituelle reste sur mon chapelet.",
+    "heading": "L’intention de prière du pape pour {month}",
+    "choose": "Même loin de Düsseldorf, je m’unis aux autres dans la prière. Sur mon chapelet, je choisis « {title} ». Ce mois-ci, je prie la dizaine « {mystery} » et je médite le mystère « {name} ».",
+    "missing": "L’intention du pape pour ce mois n’est pas encore disponible ici. La prière d’adoption spirituelle reste sur mon chapelet.",
     "prayerLabel": "L’intention à l’écran",
-    "original": "Lire en polonais",
     "language": "Français",
-    "parishLabel": "Rosaire vivant {year} (PMK Düsseldorf)",
+    "papalLabel2026": "Intentions de prière du Pape 2026",
     "listTitle": "Intentions",
     "pray": "Prier",
     "groups": [
@@ -93,7 +92,7 @@
         "Couronnement de Marie"
       ]
     ],
-    "parish2026": [
+    "papal2026": [
       "Prions pour que la Parole de Dieu nourrisse notre vie, donne de l’espoir à nos communautés et nous aide à bâtir une Église plus fraternelle et missionnaire.",
       "Prions pour que les enfants atteints de maladies incurables et leurs familles reçoivent les soins et le soutien nécessaires sans jamais perdre force ni espérance.",
       "Prions pour que les nations progressent vers un désarmement effectif, surtout nucléaire, et que leurs dirigeants choisissent le dialogue et la diplomatie.",

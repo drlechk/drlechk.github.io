@@ -25,35 +25,16 @@
         typeof pack.entries[i]?.desc === 'string' && pack.entries[i].desc.trim())) return pack;
   }
 
-  function parishEdition(catalog, year, polish) {
-    if (lang === 'pl') return polish;
-    const edition = annual(catalog, 'pmkdus-' + year + '-' + lang, year);
-    if (edition) return edition;
-    // The Düsseldorf package is in Polish. The story supplies reviewed renditions.
-    const prayers = ui['parish' + year];
-    if (!polish || prayers?.length !== 12 || !prayers.every(text => typeof text === 'string' && text.trim())) return;
-    return {
-      label: fill(ui.parishLabel, {year}),
-      entries: prayers.map((desc, index) => {
-        const label = monthFormat.format(new Date(year, index, 1));
-        return {title:label[0].toLocaleUpperCase(lang) + label.slice(1), desc};
-      })
-    };
-  }
-
   function display(date, catalog) {
     const year = date.getFullYear(), month = date.getMonth();
-    const polish = annual(catalog, 'pmkdus-' + year, year);
-    const parish = parishEdition(catalog, year, polish);
-    const pack = parish || annual(catalog, 'papal-' + year + '-' + lang, year);
-    const original = parish ? polish : annual(catalog, 'papal-' + year + '-pl', year);
+    const pack = annual(catalog, 'papal-' + year + '-' + lang, year);
     const current = pack?.entries[month];
     const label = monthFormat.format(date);
     const entries = [adoption.entries[0], ...(pack?.entries || [])];
     const chosen = mystery(year, month);
     get('h3').textContent = fill(ui.heading, {month:label});
     get('.example-copy').textContent = current
-      ? fill(ui.choose, {year, title:current.title, ...chosen}) : fill(ui.missing, {year});
+      ? fill(ui.choose, {title:current.title, ...chosen}) : ui.missing;
     get('.example-selection ul').replaceChildren(...[adoption,pack].filter(Boolean).map(item => {
       const row = document.createElement('li');
       row.textContent = item.label + ' (' + item.entries.length + ')';
@@ -103,9 +84,6 @@
     const meaning = get('.sinn');
     meaning.hidden = !current;
     meaning.textContent = current?.desc || '';
-    const details = get('.original');
-    details.hidden = lang === 'pl' || !current || !original;
-    get('.original p').textContent = details.hidden ? '' : original.entries[month].desc;
     section.hidden = false;
     return !!current;
   }

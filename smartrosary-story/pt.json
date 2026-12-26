@@ -37,22 +37,21 @@
   "adoptionApp": "Se quiseres companhia durante estes nove meses, a aplicação <a href=\"https://adoptujzycie.pl/\" hreflang=\"pl\" lang=\"pl\" rel=\"noreferrer\">Adoptuj Życie</a> lembra-te de rezar todos os dias e mostra-te como a criança cresce no ventre da mãe.",
   "prayerImages": "Encontras as duas imagens na galeria de fundos, em «Outros». A oração de adoção espiritual está disponível em oito idiomas.",
   "adoption": "Na <a href=\"https://centrumzawierzenia.jasnagora.pl/dziela/duchowa-adopcja-dziecka-poczetego/\" hreflang=\"pl\">adoção espiritual de uma criança por nascer</a>, rezo por uma criança que não conheço e cuja vida está ameaçada pelo aborto. Todos os dias, durante nove meses, rezo uma dezena do terço, meditando num mistério da vida de Jesus e de Maria. Na oração pela criança, peço também a Jesus que dê aos pais o amor e a coragem de a acolher.",
-  "living": "No <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Rosário Vivo</a> cada pessoa reza diariamente uma dezena meditando num mistério. Mesmo a milhares de quilómetros de Düsseldorf, sinto-me unido aos outros.",
+  "living": "Na nossa paróquia, rezamos juntos o <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Rosário Vivo</a>. Cada um de nós fica responsável por uma dezena e medita num dos vinte mistérios. Assim, em conjunto, rezamos todos os dias um rosário completo pela intenção de oração do Papa que o Vaticano publica mensalmente.",
   "transfer": "Na secção «Intenções» do <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=pt#usbBox\">instalador</a>, escolho a oração da adoção espiritual e as intenções mensais. Depois posso lê-las no terço sem telemóvel nem internet.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=pt\">Ver a oração e as intenções mensais ↗</a>",
-  "example": "Na nossa paróquia",
+  "example": "Rosário Vivo",
   "firstLabel": "Adoção espiritual",
   "calendar": {
     "intentionLanguage": "Idioma",
     "usbIntentions": "Intenções",
     "intentionsSelected": "{count} / 32 intenções selecionadas. Serão transferidas juntas.",
-    "heading": "A intenção de {month}",
-    "choose": "Levo no meu terço a oração da adoção espiritual e as doze intenções mensais de {year}. Escolho «{title}». Neste exemplo, rezo a dezena «{mystery}» e medito no mistério «{name}».",
-    "missing": "As intenções de {year} ainda não estão disponíveis. Mantenho no terço a oração da adoção espiritual.",
+    "heading": "A intenção de oração do Papa para {month}",
+    "choose": "Mesmo longe de Düsseldorf, uno-me aos outros na oração. No meu terço, escolho «{title}». Este mês cabe-me rezar a dezena «{mystery}» e meditar no mistério «{name}».",
+    "missing": "A intenção do Papa para este mês ainda não está disponível aqui. Mantenho no meu terço a oração da adoção espiritual.",
     "prayerLabel": "A intenção no ecrã",
-    "original": "Ler em polaco",
     "language": "Português",
-    "parishLabel": "Rosário vivo {year} (PMK Düsseldorf)",
+    "papalLabel2026": "Intenções de oração do Papa 2026",
     "listTitle": "Intenções",
     "pray": "Rezar",
     "groups": [
@@ -93,7 +92,7 @@
         "Coroação de Maria"
       ]
     ],
-    "parish2026": [
+    "papal2026": [
       "Rezemos para que a Palavra de Deus alimente a nossa vida, dê esperança às nossas comunidades e nos ajude a construir uma Igreja mais fraterna e missionária.",
       "Rezemos para que as crianças com doenças incuráveis e as suas famílias recebam os cuidados e o apoio de que precisam e nunca percam a força nem a esperança.",
       "Rezemos para que as nações avancem para um desarmamento efetivo, sobretudo nuclear, e os seus líderes escolham o diálogo e a diplomacia.",

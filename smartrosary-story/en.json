@@ -37,22 +37,21 @@
   "adoptionApp": "For a little help along the way, the <a href=\"https://adoptujzycie.pl/\" hreflang=\"pl\" lang=\"pl\" rel=\"noreferrer\">Adoptuj Życie</a> app reminds you to pray each day and shows how the child develops in the womb over those nine months.",
   "prayerImages": "Both pictures are in the wallpaper gallery under “Other”. The Spiritual Adoption prayer is available in eight languages.",
   "adoption": "In the <a href=\"https://centrumzawierzenia.jasnagora.pl/dziela/duchowa-adopcja-dziecka-poczetego/\" hreflang=\"pl\">spiritual adoption of an unborn child</a>, I pray for a child I do not know whose life is threatened by abortion. Every day for nine months I pray one decade of the Rosary, reflecting on a mystery from the lives of Jesus and Mary. In the prayer for the child, I also ask Jesus to give the parents the love and courage to welcome their child.",
-  "living": "In the <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Living Rosary</a> we pray together, each offering a daily decade while meditating on a mystery. Even thousands of miles from Düsseldorf I feel close to the others.",
+  "living": "In our parish we pray the <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Living Rosary</a> together. Each of us takes one decade and meditates on one of the twenty mysteries. Together we pray a complete Rosary every day for the Pope’s monthly prayer intention, published by the Vatican.",
   "transfer": "I select the Spiritual Adoption prayer and the monthly intentions under “Intentions” in the <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=en#usbBox\">installer</a>. I can then read them on my Rosary without my phone or an internet connection.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=en\">Read the prayer and monthly intentions ↗</a>",
-  "example": "From our parish",
+  "example": "Living Rosary",
   "firstLabel": "Spiritual Adoption",
   "calendar": {
     "intentionLanguage": "Language",
     "usbIntentions": "Intentions",
     "intentionsSelected": "{count} / 32 intentions selected. They will be combined into one upload.",
-    "heading": "The intention for {month}",
-    "choose": "I keep the Spiritual Adoption prayer and the twelve monthly intentions for {year} on my Rosary. I select “{title}”. In this example I pray the decade marked “{mystery}” and reflect on “{name}”.",
-    "missing": "The intentions for {year} are not available yet. I still have the Spiritual Adoption prayer on my Rosary.",
+    "heading": "The Pope’s prayer intention for {month}",
+    "choose": "Even when I’m far from Düsseldorf, I join the others in prayer. I select “{title}” on my Rosary. My decade this month is “{mystery}”. I meditate on “{name}”.",
+    "missing": "The Pope’s intention for this month is not yet available here. I still have the Spiritual Adoption prayer on my Rosary.",
     "prayerLabel": "The intention on the display",
-    "original": "Read in Polish",
     "language": "English",
-    "parishLabel": "Living Rosary {year} (PMK Düsseldorf)",
+    "papalLabel2026": "The Pope’s Prayer Intentions 2026",
     "listTitle": "Intentions",
     "pray": "Pray",
     "groups": [
@@ -93,7 +92,7 @@
         "Coronation of Mary"
       ]
     ],
-    "parish2026": [
+    "papal2026": [
       "May prayer with the Word of God nourish our lives, bring hope to our communities and help us build a more fraternal and missionary Church.",
       "May children with incurable illnesses and their families receive the care and support they need and never lose strength or hope.",
       "May nations work towards effective disarmament, especially nuclear disarmament, and may their leaders choose dialogue and diplomacy.",

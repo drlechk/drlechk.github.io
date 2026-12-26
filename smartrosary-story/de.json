@@ -37,22 +37,21 @@
   "adoptionApp": "Wenn du dir für diese neun Monate Begleitung wünschst, erinnert dich die App <a href=\"https://adoptujzycie.pl/\" hreflang=\"pl\" lang=\"pl\" rel=\"noreferrer\">Adoptuj Życie</a> täglich ans Gebet und zeigt dir, wie sich das Kind im Mutterleib entwickelt.",
   "prayerImages": "Beide Bilder findest du in der Hintergrundgalerie unter „Sonstige“. Das Gebet zur geistigen Adoption gibt es in acht Sprachen.",
   "adoption": "Bei der <a href=\"https://centrumzawierzenia.jasnagora.pl/dziela/duchowa-adopcja-dziecka-poczetego/\" hreflang=\"pl\">geistlichen Adoption eines ungeborenen Kindes</a> <span lang=\"pl\">(Duchowa Adopcja Dziecka Poczętego)</span> bete ich für ein Kind, das ich nicht kenne und dessen Leben durch einen Schwangerschaftsabbruch bedroht ist. Neun Monate lang bete ich jeden Tag ein Gesätz des Rosenkranzes und betrachte dabei ein Geheimnis aus dem Leben Jesu und Mariens. Im anschließenden Gebet bitte ich Jesus auch um Liebe und Mut für die Eltern, damit sie ihr Kind annehmen können.",
-  "living": "Beim <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Lebendigen Rosenkranz</a> <span lang=\"pl\">(Żywy Różaniec)</span> beten wir als Gemeinschaft. Jeder übernimmt täglich ein Gesätz und betrachtet dabei eines der Rosenkranzgeheimnisse. Für mich ist es schön, auch Tausende Kilometer von Düsseldorf entfernt mit anderen im Gebet verbunden zu sein.",
+  "living": "In unserer Gemeinde beten wir gemeinsam den <a href=\"https://archwwa.pl/wspolnota/stowarzyszenie-zywy-rozaniec/\" hreflang=\"pl\">Lebendigen Rosenkranz</a>. Jeder von uns übernimmt ein Gesätz und betrachtet dabei eines der zwanzig Geheimnisse. So beten wir zusammen jeden Tag einen vollständigen Rosenkranz für das monatliche Gebetsanliegen des Papstes, das der Vatikan veröffentlicht.",
   "transfer": "Das Gebet zur geistlichen Adoption und die Monatsanliegen kann ich im <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=de#usbBox\">Installer</a> unter „Intentionen“ auswählen. Danach kann ich sie auch ohne Internet und Handy auf dem Rosary nachlesen.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=de\">Gebetstext und Monatsanliegen ansehen ↗</a>",
-  "example": "Ein Beispiel aus unserer Gemeinde",
+  "example": "Lebendiger Rosenkranz",
   "firstLabel": "Geistige Adoption",
   "calendar": {
     "intentionLanguage": "Sprache",
     "usbIntentions": "Intentionen",
     "intentionsSelected": "{count} / 32 Intentionen ausgewählt. Sie werden gemeinsam übertragen.",
-    "heading": "Das Anliegen für {month}",
-    "choose": "Auf meinem Rosary habe ich das Gebet zur geistlichen Adoption und alle zwölf Monatsanliegen für {year} dabei. Diesen Monat wähle ich „{title}“. Beim Beten des Gesätzes „{mystery}“ betrachte ich das Geheimnis „{name}“.",
-    "missing": "Die Anliegen für {year} liegen noch nicht vor. Das Gebet zur geistlichen Adoption bleibt auf meinem Rosary.",
+    "heading": "Das Gebetsanliegen des Papstes für {month}",
+    "choose": "Auch wenn ich weit von Düsseldorf entfernt bin, bete ich mit den anderen. Auf meinem Rosary wähle ich „{title}“. Mein Gesätz in diesem Monat ist „{mystery}“. Dabei betrachte ich das Geheimnis „{name}“.",
+    "missing": "Das Gebetsanliegen des Papstes für diesen Monat ist hier noch nicht verfügbar. Das Gebet zur geistigen Adoption bleibt auf meinem Rosary.",
     "prayerLabel": "Das Anliegen auf dem Display",
-    "original": "Auf Polnisch lesen",
     "language": "Deutsch",
-    "parishLabel": "Lebendiger Rosenkranz {year} (PMK Düsseldorf)",
+    "papalLabel2026": "Gebetsanliegen des Papstes 2026",
     "listTitle": "Anliegen",
     "pray": "Beten",
     "groups": [
@@ -93,7 +92,7 @@
         "Krönung Marias"
       ]
     ],
-    "parish2026": [
+    "papal2026": [
       "Beten wir, dass Gottes Wort unserem Leben Nahrung und unseren Gemeinden Hoffnung schenkt und uns hilft, eine geschwisterliche und missionarische Kirche zu bauen.",
       "Beten wir, dass unheilbar kranke Kinder und ihre Familien medizinische Hilfe und Begleitung erhalten und niemals Kraft und Hoffnung verlieren.",
       "Beten wir, dass die Völker wirksam abrüsten, besonders bei Atomwaffen, und dass die Verantwortlichen den Dialog und die Diplomatie wählen.",

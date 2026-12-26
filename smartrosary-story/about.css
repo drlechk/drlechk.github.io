@@ -233,8 +233,6 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
 .example-text{white-space:pre-line;overflow-wrap:anywhere;text-align:center;line-height:1.43;flex:1}
 .example-pray{background:#c6aff8;border-radius:4cqw;text-align:center;padding:3cqw;color:black;margin:1cqw 4cqw 0}
 #beispiel .folge{align-items:start}
-#beispiel .sinn,.original p{white-space:pre-line}
-#beispiel .original{max-width:710px;margin:16px auto 0}
-#beispiel .original summary{color:var(--blue);cursor:pointer;font-size:15px;font-weight:700}
+#beispiel .sinn{white-space:pre-line}
 #beispiel.no-year .folge{grid-template-columns:minmax(0,1fr)}
 @media(max-width:450px){.example-selection{grid-template-columns:1fr}}
