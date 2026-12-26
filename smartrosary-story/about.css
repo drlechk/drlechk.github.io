@@ -226,7 +226,12 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
 .example-row{background:#19243a;border-radius:4cqw;padding:2cqw 3.5cqw;height:calc((100% - 6cqw)/4);min-height:20cqw;display:flex;flex-direction:column;justify-content:center;line-height:1.2}
 .example-row+.example-row{margin-top:2cqw}
 .example-row[aria-current]{background:#1b304d;box-shadow:inset 0 0 0 .45cqw #64b6ff}
-.example-row small,.example-decade{color:#5daefa;font-size:5.25cqw}
+/* Match the Rosary display in both site themes (ui/PrayerColors.h). */
+.example-screen [data-set="1"]{color:#609fdb}
+.example-screen [data-set="2"]{color:#eac05b}
+.example-screen [data-set="3"]{color:#d8797d}
+.example-screen [data-set="4"]{color:#5aaf90}
+.example-row small,.example-decade{font-size:5.25cqw}
 .example-row small::before,.example-decade::before{content:"✳ ";font-family:system-ui}
 [data-view=prayer] .example-head{color:white;margin:0}
 .example-decade{text-align:center;font-size:6.3cqw;border-bottom:.45cqw solid #665b7e;padding-bottom:2cqw}

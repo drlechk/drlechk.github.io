@@ -24,7 +24,7 @@
     if (!pair) return;
     const [set, part] = pair;
     const group = ui.groups[set - 1];
-    return {mystery:group[0] + ' ' + roman[part - 1], name:group[part + 1]};
+    return {set, mystery:group[0] + ' ' + roman[part - 1], name:group[part + 1]};
   }
 
   function prayerMonth(date) {
@@ -69,6 +69,7 @@
         screen.querySelector('.example-head').textContent = current?.title || '';
         const decade = screen.querySelector('.example-decade');
         decade.hidden = !chosen;
+        decade.dataset.set = chosen?.set || '';
         decade.textContent = chosen?.mystery || '';
         figure.querySelector('figcaption').textContent = current ? ui.prayerLabel + suffix : '';
         const text = screen.querySelector('.example-text');
@@ -94,6 +95,7 @@
           const assigned = mystery(pack.months[index-1]);
           if (assigned) {
             const subtitle = document.createElement('small');
+            subtitle.dataset.set = assigned.set;
             subtitle.textContent = assigned.mystery;
             row.append(subtitle);
           }
