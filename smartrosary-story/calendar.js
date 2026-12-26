@@ -1,10 +1,10 @@
-// Render the same calendar month in the installer, list, prayer and translation.
+// Use the page language for the package selection, both lists and the prayer.
 (() => {
   const section = document.getElementById('beispiel');
   const get = selector => section.querySelector(selector);
   const {ui, items} = JSON.parse(document.getElementById('monthly-data').textContent);
   const lang = document.documentElement.lang;
-  const adoption = items.find(item => item.id === 'duchowa-adopcja');
+  const adoption = items.find(item => item.id === (lang === 'pl' ? 'duchowa-adopcja' : 'duchowa-adopcja-' + lang));
   const monthFormat = new Intl.DateTimeFormat(lang, {month:'long', year:'numeric'});
   const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => values[key]);
   const roman = ['I','II','III','IV','V'];
@@ -25,11 +25,28 @@
         typeof pack.entries[i]?.desc === 'string' && pack.entries[i].desc.trim())) return pack;
   }
 
+  function parishEdition(catalog, year, polish) {
+    if (lang === 'pl') return polish;
+    const edition = annual(catalog, 'pmkdus-' + year + '-' + lang, year);
+    if (edition) return edition;
+    // The Düsseldorf package is in Polish. The story supplies reviewed renditions.
+    const prayers = ui['parish' + year];
+    if (!polish || prayers?.length !== 12 || !prayers.every(text => typeof text === 'string' && text.trim())) return;
+    return {
+      label: fill(ui.parishLabel, {year}),
+      entries: prayers.map((desc, index) => {
+        const label = monthFormat.format(new Date(year, index, 1));
+        return {title:label[0].toLocaleUpperCase(lang) + label.slice(1), desc};
+      })
+    };
+  }
+
   function display(date, catalog) {
     const year = date.getFullYear(), month = date.getMonth();
-    const parish = annual(catalog, 'pmkdus-' + year, year);
-    const pack = parish || annual(catalog, 'papal-' + year + '-pl', year);
-    const local = parish ? undefined : annual(catalog, 'papal-' + year + '-' + lang, year);
+    const polish = annual(catalog, 'pmkdus-' + year, year);
+    const parish = parishEdition(catalog, year, polish);
+    const pack = parish || annual(catalog, 'papal-' + year + '-' + lang, year);
+    const original = parish ? polish : annual(catalog, 'papal-' + year + '-pl', year);
     const current = pack?.entries[month];
     const label = monthFormat.format(date);
     const entries = [adoption.entries[0], ...(pack?.entries || [])];
@@ -69,7 +86,6 @@
         row.className = 'example-row';
         row.setAttribute('role','listitem');
         const title = document.createElement('span');
-        title.lang = 'pl';
         title.textContent = entry.title;
         row.append(title);
         if (index) {
@@ -84,13 +100,12 @@
       if (view === 'month') figure.querySelector('figcaption').textContent =
         current ? label + ' · ' + chosen.mystery : '';
     }
-    const translated = local?.entries[month].desc || (parish && year === 2026 && ui.parish2026?.[month]);
     const meaning = get('.sinn');
     meaning.hidden = !current;
-    meaning.lang = translated ? lang : 'pl';
-    meaning.textContent = translated || current?.desc || '';
-    get('.original').hidden = !current || !translated || lang === 'pl';
-    get('.original p').textContent = current?.desc || '';
+    meaning.textContent = current?.desc || '';
+    const details = get('.original');
+    details.hidden = lang === 'pl' || !current || !original;
+    get('.original p').textContent = details.hidden ? '' : original.entries[month].desc;
     section.hidden = false;
     return !!current;
   }

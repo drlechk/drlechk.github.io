@@ -51,7 +51,8 @@
     "missing": "Intencje na rok {year} nie są jeszcze dostępne. Na różańcu pozostaje modlitwa Duchowej Adopcji.",
     "prayerLabel": "Intencja na ekranie",
     "original": "Tekst polski",
-    "polish": "Polski",
+    "language": "Polski",
+    "parishLabel": "Żywy Różaniec {year} (PMK Düsseldorf)",
     "listTitle": "Intencje",
     "pray": "Módl się",
     "groups": [

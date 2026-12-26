@@ -41,7 +41,7 @@
   "transfer": "I select the Spiritual Adoption prayer and the monthly intentions under “Intentions” in the <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=en#usbBox\">installer</a>. I can then read them on my Rosary without my phone or an internet connection.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=en\">Read the prayer and monthly intentions ↗</a>",
   "example": "From our parish",
-  "firstLabel": "Spiritual adoption",
+  "firstLabel": "Spiritual Adoption",
   "calendar": {
     "intentionLanguage": "Language",
     "usbIntentions": "Intentions",
@@ -50,8 +50,9 @@
     "choose": "I keep the Spiritual Adoption prayer and the twelve monthly intentions for {year} on my Rosary. I select “{title}”. In this example I pray the decade marked “{mystery}” and reflect on “{name}”.",
     "missing": "The intentions for {year} are not available yet. I still have the Spiritual Adoption prayer on my Rosary.",
     "prayerLabel": "The intention on the display",
-    "original": "Polish original",
-    "polish": "Polish",
+    "original": "Read in Polish",
+    "language": "English",
+    "parishLabel": "Living Rosary {year} (PMK Düsseldorf)",
     "listTitle": "Intentions",
     "pray": "Pray",
     "groups": [

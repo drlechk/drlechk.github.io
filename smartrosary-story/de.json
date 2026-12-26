@@ -41,7 +41,7 @@
   "transfer": "Das Gebet zur geistlichen Adoption und die Monatsanliegen kann ich im <a href=\"https://drlechk.github.io/smartrosary-web-installer/?lang=de#usbBox\">Installer</a> unter „Intentionen“ auswählen. Danach kann ich sie auch ohne Internet und Handy auf dem Rosary nachlesen.",
   "catalogue": "<a href=\"https://drlechk.github.io/smartrosary-intentions/?lang=de\">Gebetstext und Monatsanliegen ansehen ↗</a>",
   "example": "Ein Beispiel aus unserer Gemeinde",
-  "firstLabel": "Geistliche Adoption",
+  "firstLabel": "Geistige Adoption",
   "calendar": {
     "intentionLanguage": "Sprache",
     "usbIntentions": "Intentionen",
@@ -50,8 +50,9 @@
     "choose": "Auf meinem Rosary habe ich das Gebet zur geistlichen Adoption und alle zwölf Monatsanliegen für {year} dabei. Diesen Monat wähle ich „{title}“. Beim Beten des Gesätzes „{mystery}“ betrachte ich das Geheimnis „{name}“.",
     "missing": "Die Anliegen für {year} liegen noch nicht vor. Das Gebet zur geistlichen Adoption bleibt auf meinem Rosary.",
     "prayerLabel": "Das Anliegen auf dem Display",
-    "original": "Im polnischen Original",
-    "polish": "Polnisch",
+    "original": "Auf Polnisch lesen",
+    "language": "Deutsch",
+    "parishLabel": "Lebendiger Rosenkranz {year} (PMK Düsseldorf)",
     "listTitle": "Anliegen",
     "pray": "Beten",
     "groups": [

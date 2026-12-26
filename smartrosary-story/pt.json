@@ -50,8 +50,9 @@
     "choose": "Levo no meu terço a oração da adoção espiritual e as doze intenções mensais de {year}. Escolho «{title}». Neste exemplo, rezo a dezena «{mystery}» e medito no mistério «{name}».",
     "missing": "As intenções de {year} ainda não estão disponíveis. Mantenho no terço a oração da adoção espiritual.",
     "prayerLabel": "A intenção no ecrã",
-    "original": "Original em polaco",
-    "polish": "Polaco",
+    "original": "Ler em polaco",
+    "language": "Português",
+    "parishLabel": "Rosário vivo {year} (PMK Düsseldorf)",
     "listTitle": "Intenções",
     "pray": "Rezar",
     "groups": [

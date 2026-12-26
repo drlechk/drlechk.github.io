@@ -50,8 +50,9 @@
     "choose": "Llevo en mi rosario la oración de adopción espiritual y las doce intenciones mensuales de {year}. Elijo «{title}». En este ejemplo rezo la decena «{mystery}» y medito el misterio «{name}».",
     "missing": "Las intenciones de {year} aún no están disponibles. Conservo la oración de adopción espiritual en mi rosario.",
     "prayerLabel": "La intención en la pantalla",
-    "original": "Original en polaco",
-    "polish": "Polaco",
+    "original": "Leer en polaco",
+    "language": "Español",
+    "parishLabel": "Rosario vivo {year} (PMK Düsseldorf)",
     "listTitle": "Intenciones",
     "pray": "Rezar",
     "groups": [

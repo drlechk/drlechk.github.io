@@ -50,8 +50,9 @@
     "choose": "Je garde sur mon chapelet la prière d’adoption spirituelle et les douze intentions mensuelles de {year}. Je choisis « {title} ». Dans cet exemple, je prie la dizaine « {mystery} » et je médite le mystère « {name} ».",
     "missing": "Les intentions pour {year} ne sont pas encore disponibles. La prière d’adoption spirituelle reste sur mon chapelet.",
     "prayerLabel": "L’intention à l’écran",
-    "original": "Original en polonais",
-    "polish": "Polonais",
+    "original": "Lire en polonais",
+    "language": "Français",
+    "parishLabel": "Rosaire vivant {year} (PMK Düsseldorf)",
     "listTitle": "Intentions",
     "pray": "Prier",
     "groups": [
