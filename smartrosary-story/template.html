@@ -24,7 +24,7 @@
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
   <link rel="stylesheet" href="design/base.css?v=exam-1">
-  <link rel="stylesheet" href="design/about.css?v=exam-1">
+  <link rel="stylesheet" href="design/about.css?v=calendar-1">
   <link rel="stylesheet" href="design/disclosure.css">
   <script defer src="design/site.js?v=gallery-2"></script>
 </head>
@@ -90,19 +90,28 @@
 <p>{{copy.transfer}}</p>
 <p class="more">{{copy.catalogue}}</p>
 </section>
-<section id="beispiel">
-<div class="einsatz"><div>
-<p class="over">{{copy.example}}</p>
-<h3>{{copy.month}}</h3>
-<p>{{copy.choose}}</p>
-</div>
-<figure><img class="auswahl hell" src="design/about/auswahl-{{lang}}.png"  alt="{{copy.selection}}"><img class="auswahl dunkel" src="design/about/auswahl-dunkel-{{lang}}.png"  alt="{{copy.selection}}"></figure></div>
-<div class="folge">
-<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/duchowa-{{lang}}.webp" width="368" height="448" alt="{{copy.first}}"></div></div></div><figcaption>{{copy.firstLabel}}</figcaption></figure>
-<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/dezember-{{lang}}.webp" width="368" height="448" alt="{{copy.selected}}"></div></div></div><figcaption>{{copy.selectedLabel}}</figcaption></figure>
-<figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><img src="design/about/monatstext-{{lang}}.webp" width="368" height="448" alt="{{copy.prayer}}"></div></div></div><figcaption>{{copy.prayerLabel}}</figcaption></figure></div>
-<p class="sinn">{{copy.meaning}}</p>
+<section id="beispiel" hidden>
+  <div class="einsatz">
+    <div>
+      <p class="over">{{copy.example}}</p>
+      <h3></h3>
+      <p class="example-copy"></p>
+    </div>
+    <div class="example-selection">
+      <div><strong>{{copy.calendar.intentionLanguage}}</strong><span>{{copy.calendar.polish}}</span></div>
+      <div><strong>{{copy.calendar.usbIntentions}}</strong><ul lang="pl"></ul><small></small></div>
+    </div>
+  </div>
+  <div class="folge">
+    <figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><div class="example-screen" data-view="year"><div class="example-head"></div><div class="example-rows" tabindex="0" role="list"></div></div></div></div></div><figcaption>{{copy.firstLabel}}</figcaption></figure>
+    <figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><div class="example-screen" data-view="month"><div class="example-head"></div><div class="example-rows" tabindex="0" role="list"></div></div></div></div></div><figcaption></figcaption></figure>
+    <figure><div class="rosary-stage" data-shape="portrait"><div class="rosary-case"><i class="case-key aux"></i><i class="case-port"></i><i class="case-key"></i><div class="rosary-glass"><div class="example-screen" data-view="prayer"><div class="example-head" lang="pl"></div><div class="example-decade"></div><div class="example-text" lang="pl" tabindex="0"></div><div class="example-pray" aria-hidden="true">{{copy.calendar.pray}}</div></div></div></div></div><figcaption>{{copy.calendar.prayerLabel}}</figcaption></figure>
+  </div>
+  <p class="sinn"></p>
+  <details class="original"><summary>{{copy.calendar.original}}</summary><p lang="pl"></p></details>
 </section>
+<script id="monthly-data" type="application/json">{{calendarData}}</script>
+<script>{{calendarScript}}</script>
 <section class="row" id="intention">
   <div>
     <h2>{{copy.spontaneous}}</h2>

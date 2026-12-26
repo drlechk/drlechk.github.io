@@ -140,7 +140,7 @@ html:lang(pl) .parish-translation{display:none}
 #beispiel figure{margin:0}
 .einsatz,.folge{display:grid;align-items:center;gap:clamp(22px,4vw,55px)}
 .einsatz{grid-template-columns:1.2fr 1fr}
-[data-sr-theme=light] .dunkel,[data-sr-theme=dark] .hell{display:none}.auswahl{border-radius:12px;border:1px solid var(--line);margin:auto}
+[data-sr-theme=light] .dunkel,[data-sr-theme=dark] .hell{display:none}
 .folge{grid-template-columns:repeat(3,minmax(0,1fr));margin:46px auto 36px}
 .sinn{max-width:710px;margin:auto;border-left:2px solid var(--gold);padding-left:22px;font:400 23px/1.53 var(--serif);color:var(--ink);hyphens:manual}
 @media(max-width:900px){.einsatz{grid-template-columns:1fr}.folge{gap:12px;align-items:start}}
@@ -207,3 +207,34 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
   .prayer-art{grid-template-columns:1fr;gap:18px}
   .prayer-art figure{width:min(72%,244px);margin:auto}
 }
+
+/* The public example follows the 368 × 448 portrait display. */
+#beispiel [hidden],#beispiel[hidden]{display:none!important}
+.example-selection{display:grid;grid-template-columns:1fr 2fr;gap:12px;font-size:14px;line-height:1.45;color:var(--ink)}
+.example-selection strong{display:block;margin-bottom:8px}
+.example-selection span,.example-selection li{display:block;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.example-selection ul{margin:0;padding:0;list-style:none}
+.example-selection li{background:var(--soft);border-color:var(--blue);padding-left:34px;position:relative;margin-bottom:6px;overflow-wrap:anywhere}
+.example-selection li::before{content:"✓";position:absolute;left:11px;font-weight:800;color:var(--blue)}
+.example-selection small{display:block;color:var(--body);font-size:13px}
+.example-screen{height:100%;display:flex;flex-direction:column;gap:2cqw;background:#000;color:#fff;padding:3.5cqw 4cqw;font:500 6.7cqw/1.3 Manrope,system-ui,sans-serif}
+.example-head{position:relative;text-align:center;padding:0 6cqw;margin-bottom:1.5cqw;color:#c6aff8;overflow-wrap:anywhere}
+.example-head::before{content:"←";position:absolute;left:0;color:#a6b0bd}
+.example-rows,.example-text{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#695e88 #000;min-height:0}
+.example-rows:focus-visible,.example-text:focus-visible{outline-offset:-2px}
+.example-rows{flex:1}
+.example-row{background:#19243a;border-radius:4cqw;padding:2cqw 3.5cqw;height:calc((100% - 6cqw)/4);min-height:20cqw;display:flex;flex-direction:column;justify-content:center;line-height:1.2}
+.example-row+.example-row{margin-top:2cqw}
+.example-row[aria-current]{background:#1b304d;box-shadow:inset 0 0 0 .45cqw #64b6ff}
+.example-row small,.example-decade{color:#5daefa;font-size:5.25cqw}
+.example-row small::before,.example-decade::before{content:"✳ ";font-family:system-ui}
+[data-view=prayer] .example-head{color:white;margin:0}
+.example-decade{text-align:center;font-size:6.3cqw;border-bottom:.45cqw solid #665b7e;padding-bottom:2cqw}
+.example-text{white-space:pre-line;overflow-wrap:anywhere;text-align:center;line-height:1.43;flex:1}
+.example-pray{background:#c6aff8;border-radius:4cqw;text-align:center;padding:3cqw;color:black;margin:1cqw 4cqw 0}
+#beispiel .folge{align-items:start}
+#beispiel .sinn,.original p{white-space:pre-line}
+#beispiel .original{max-width:710px;margin:16px auto 0}
+#beispiel .original summary{color:var(--blue);cursor:pointer;font-size:15px;font-weight:700}
+#beispiel.no-year .folge{grid-template-columns:minmax(0,1fr)}
+@media(max-width:450px){.example-selection{grid-template-columns:1fr}}
