@@ -9,11 +9,28 @@
   const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => values[key]);
   const roman = ['I','II','III','IV','V'];
 
-  function mystery(year, month) {
-    // The example cycles through the twenty mysteries without resetting in January.
-    const n = (((year - 2025) * 12 + month) % 20 + 20) % 20;
-    const group = ui.groups[Math.floor(n / 5)];
-    return {mystery:group[0] + ' ' + roman[n % 5], name:group[2 + n % 5]};
+  // The published example has its own assignments, independent of the papal texts.
+  // Pairs are [mystery group, decade], both one-based in device order.
+  const assignments = {
+    '2026-12': [2,2],
+    '2027-01': [3,1], '2027-02': [3,2], '2027-03': [3,3],
+    '2027-04': [3,4], '2027-05': [3,5], '2027-06': [4,1],
+    '2027-07': [3,4], '2027-08': [3,5], '2027-09': [4,1],
+    '2027-10': [4,2], '2027-11': [4,3], '2027-12': [4,4],
+  };
+
+  function mystery(key) {
+    const pair = assignments[key];
+    if (!pair) return;
+    const [set, part] = pair;
+    const group = ui.groups[set - 1];
+    return {mystery:group[0] + ' ' + roman[part - 1], name:group[part + 1]};
+  }
+
+  function prayerMonth(date) {
+    // The December 2026 assignment runs through Sunday, 3 January 2027.
+    return date.getFullYear() === 2027 && date.getMonth() === 0 && date.getDate() <= 3
+      ? new Date(2026, 11, 1) : date;
   }
 
   function annual(catalog, id, year) {
@@ -31,10 +48,12 @@
     const current = pack?.entries[month];
     const label = monthFormat.format(date);
     const entries = [adoption.entries[0], ...(pack?.entries || [])];
-    const chosen = mystery(year, month);
+    const chosen = mystery(pack?.months[month]);
+    const suffix = chosen ? ' · ' + chosen.mystery : '';
     get('h3').textContent = fill(ui.heading, {month:label});
-    get('.example-copy').textContent = current
-      ? fill(ui.choose, {title:current.title, ...chosen}) : ui.missing;
+    const copy = get('.example-copy');
+    copy.hidden = !!current && !chosen;
+    copy.textContent = chosen ? fill(ui.choose, {title:current.title, ...chosen}) : current ? '' : ui.missing;
     get('.example-selection ul').replaceChildren(...[adoption,pack].filter(Boolean).map(item => {
       const row = document.createElement('li');
       row.textContent = item.label + ' (' + item.entries.length + ')';
@@ -48,8 +67,10 @@
       figure.hidden = view !== 'year' && !current;
       if (view === 'prayer') {
         screen.querySelector('.example-head').textContent = current?.title || '';
-        screen.querySelector('.example-decade').textContent = current ? chosen.mystery : '';
-        figure.querySelector('figcaption').textContent = current ? ui.prayerLabel + ' · ' + chosen.mystery : '';
+        const decade = screen.querySelector('.example-decade');
+        decade.hidden = !chosen;
+        decade.textContent = chosen?.mystery || '';
+        figure.querySelector('figcaption').textContent = current ? ui.prayerLabel + suffix : '';
         const text = screen.querySelector('.example-text');
         text.textContent = current?.desc || '';
         text.scrollTop = 0;
@@ -70,16 +91,19 @@
         title.textContent = entry.title;
         row.append(title);
         if (index) {
-          const subtitle = document.createElement('small');
-          subtitle.textContent = mystery(year,index-1).mystery;
-          row.append(subtitle);
+          const assigned = mystery(pack.months[index-1]);
+          if (assigned) {
+            const subtitle = document.createElement('small');
+            subtitle.textContent = assigned.mystery;
+            row.append(subtitle);
+          }
           if (index === month+1) row.setAttribute('aria-current','date');
         }
         return row;
       }));
       list.scrollTop = 0;
       if (view === 'month') figure.querySelector('figcaption').textContent =
-        current ? label + ' · ' + chosen.mystery : '';
+        current ? label + suffix : '';
     }
     const meaning = get('.sinn');
     meaning.hidden = !current;
@@ -91,20 +115,21 @@
   let rendered, timer;
   async function refresh() {
     const now = new Date();
-    const month = now.getFullYear() + '-' + now.getMonth();
+    const date = prayerMonth(now);
+    const month = date.getFullYear() + '-' + date.getMonth();
     clearTimeout(timer);
     const tomorrow = new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
     timer = setTimeout(refresh, tomorrow-now+100);
     if (rendered === month) return;
     rendered = month;
-    if (display(now,items)) return;
+    if (display(date,items)) return;
     // A later year may already be in the public catalogue before the next site build.
     try {
       const response = await fetch('/smartrosary-intentions/intentions-data.json',
         {credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(6000)});
       if (!response.ok) return;
       const latest = await response.json();
-      if (rendered === month && Array.isArray(latest.items)) display(now, latest.items);
+      if (rendered === month && Array.isArray(latest.items)) display(date, latest.items);
     } catch { /* Leave the dated, adoption-only example in place. */ }
   }
   refresh();
