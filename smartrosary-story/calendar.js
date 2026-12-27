@@ -4,6 +4,8 @@
   const get = selector => section.querySelector(selector);
   const {ui, items} = JSON.parse(document.getElementById('monthly-data').textContent);
   const lang = document.documentElement.lang;
+  const source = document.querySelector('[data-papal-source]');
+  const source2026 = source?.href;
   const adoption = items.find(item => item.id === (lang === 'pl' ? 'duchowa-adopcja' : 'duchowa-adopcja-' + lang));
   const monthFormat = new Intl.DateTimeFormat(lang, {month:'long', year:'numeric'});
   const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => values[key]);
@@ -45,6 +47,13 @@
   function display(date, catalog) {
     const year = date.getFullYear(), month = date.getMonth();
     const pack = annual(catalog, 'papal-' + year + '-' + lang, year);
+    if (source) {
+      const pdf = pack?.sourceUrl;
+      source.href = year === 2026 ? source2026 :
+        typeof pdf === 'string' && /^https:\/\/www\.popesprayer\.va\/wp-content\/uploads\/[a-zA-Z0-9._/-]+\.pdf$/i.test(pdf)
+          ? pdf : 'https://www.popesprayer.va/pray/';
+      source.type = source.href.endsWith('.pdf') ? 'application/pdf' : 'text/html';
+    }
     const current = pack?.entries[month];
     const label = monthFormat.format(date);
     const entries = [adoption.entries[0], ...(pack?.entries || [])];
