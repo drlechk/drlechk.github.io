@@ -24,7 +24,7 @@
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
   <link rel="stylesheet" href="design/base.css?v=exam-1">
-  <link rel="stylesheet" href="design/about.css?v=calendar-2">
+  <link rel="stylesheet" href="design/about.css?v=rosary-home-1">
   <link rel="stylesheet" href="design/disclosure.css">
   <script defer src="design/site.js?v=gallery-2"></script>
 </head>
@@ -215,6 +215,18 @@
       <p>{{copy.tracker}}</p>
       <p class="more"><a href="https://drlechk.github.io/smartrosary-dashboard/?lang={{lang}}#historyEditorTitle">{{copy.history}} ↗</a></p>
     </div>
+  </div>
+  <div class="row home-history" id="home-assistant">
+    <div>
+      <h3>{{copy.homeTitle}}</h3>
+      <p>{{copy.homeStory}}</p>
+      <p class="more"><a href="https://drlechk.github.io/smartrosary-ha/{{lang}}.html">{{copy.homeLink}}</a></p>
+    </div>
+    <figure>
+      <img class="hell" src="design/about/card-{{lang}}-light.webp" loading="lazy" width="1040" height="578" alt="{{copy.homeAlt}}">
+      <img class="dunkel" src="design/about/card-{{lang}}-dark.webp" loading="lazy" width="1040" height="578" alt="{{copy.homeAlt}}">
+      <figcaption>Home Assistant · Smart Rosary · <time datetime="2026-12-27">27.12.2026</time></figcaption>
+    </figure>
   </div>
 </section>
 <div class="band"><section class="row" id="motiv"><div>

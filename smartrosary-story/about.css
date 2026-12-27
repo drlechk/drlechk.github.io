@@ -241,3 +241,7 @@ html:lang(fr){--display:url("displays/exam-fr.webp")}
 #beispiel .sinn{white-space:pre-line}
 #beispiel.no-year .folge{grid-template-columns:minmax(0,1fr)}
 @media(max-width:450px){.example-selection{grid-template-columns:1fr}}
+.home-history{margin-top:clamp(36px,6vw,72px);scroll-margin-top:6rem}
+.home-history figure{margin:0}
+.home-history img{width:100%;height:auto;vertical-align:middle;filter:drop-shadow(0 10px 16px #0f39511a)}
+html:not([data-sr-theme]) .home-history .dunkel{display:none}
