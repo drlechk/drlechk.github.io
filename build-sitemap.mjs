@@ -26,8 +26,18 @@ const modified = {
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
   'smartrosary-history-editor/': '2026-12-21',
-  'smartrosary-intentions-editor/': '2026-12-24'
+  'smartrosary-intentions-editor/': '2026-12-24',
+  'smartrosary-filemanager/': '2026-12-28'
 };
+// Language pickers at these roots use en.html as their canonical page.
+const appLanguages = ['de', 'en', 'es', 'fr', 'pl', 'pt'];
+for (const [site, languages, date] of [
+  ['smartrosary-case', [...appLanguages, 'it', 'la'], '2026-12-23'],
+  ['smartrosary-desktop-app', appLanguages, '2026-12-27'],
+  ['smartrosary-ha', appLanguages, '2026-12-28']
+]) {
+  for (const language of languages) modified[site + '/' + language + '.html'] = date;
+}
 const [home,...tools] = Object.entries(modified).map(([path,date]) =>
   '<url><loc>'+host+path+'</loc><lastmod>'+date+'</lastmod></url>');
 entries.unshift(home);
