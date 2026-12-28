@@ -20,7 +20,7 @@ if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error
 // Dates of substantive changes to the site and standalone tools. The two
 // imported sitemaps already carry their own per-page content dates.
 const modified = {
-  '': '2026-12-16',
+  '': '2026-12-28',
   'smartrosary-web-installer/': '2026-12-26',
   'smartrosary-dashboard/': '2026-12-26',
   'smartrosary-audio/': '2026-12-16',
@@ -33,7 +33,7 @@ const modified = {
 const appLanguages = ['de', 'en', 'es', 'fr', 'pl', 'pt'];
 for (const [site, languages, date] of [
   ['smartrosary-case', [...appLanguages, 'it', 'la'], '2026-12-23'],
-  ['smartrosary-desktop-app', appLanguages, '2026-12-27'],
+  ['smartrosary-desktop-app', appLanguages, '2026-12-28'],
   ['smartrosary-ha', appLanguages, '2026-12-28']
 ]) {
   for (const language of languages) modified[site + '/' + language + '.html'] = date;

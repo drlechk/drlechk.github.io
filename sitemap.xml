@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://drlechk.github.io/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://drlechk.github.io/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/pl.html</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
   <url><loc>https://drlechk.github.io/smartrosary/en.html</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://drlechk.github.io/smartrosary/design/smartrosary-hand-pl.jpg</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-hand.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-train.webp</image:loc></image:image><image:image><image:loc>https://drlechk.github.io/smartrosary/design/waveshare-evening.webp</image:loc></image:image></url>
@@ -75,12 +75,12 @@
   <url><loc>https://drlechk.github.io/smartrosary-case/pt.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary-case/it.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary-case/la.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/de.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/en.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/es.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/fr.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/pl.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/pt.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/de.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/en.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/es.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/fr.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/pl.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://drlechk.github.io/smartrosary-desktop-app/pt.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary-ha/de.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary-ha/en.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://drlechk.github.io/smartrosary-ha/es.html</loc><lastmod>2026-12-28</lastmod></url>
