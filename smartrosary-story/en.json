@@ -181,6 +181,7 @@
   "homeTitle": "My rosary at home",
   "homeStory": "I’m a smart home enthusiast, too. That’s why I built a card for Home Assistant. I can see my prayer history on my dashboard and set up an evening reminder for days when I forget to pray.",
   "homeLink": "My card and example automations",
+  "homeDemo": "Sample data",
   "homeAlt": "My Smart Rosary card showing seven days of prayer history",
   "tracker": "On the larger screen I can also see how much time I’ve spent praying and take a closer look at today’s entries. The history doesn’t say which intention I chose. That part is still up to my memory.",
   "stats": "Prayer statistics in the app",

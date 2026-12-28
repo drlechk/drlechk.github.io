@@ -181,6 +181,7 @@
   "homeTitle": "Mon chapelet dans la maison connectée",
   "homeStory": "Je suis aussi passionné de domotique. J’ai donc créé ma propre carte pour Home Assistant. Sur mon tableau de bord, je vois quand j’ai prié. Et si j’oublie de prier, je peux programmer un rappel pour le soir.",
   "homeLink": "Ma carte et des exemples d’automatisations",
+  "homeDemo": "Données fictives",
   "homeAlt": "Ma carte Smart Rosary avec les prières des sept derniers jours",
   "tracker": "Sur le grand écran, je vois aussi combien de temps j’ai consacré à la prière et je peux regarder le détail de ma journée. L’historique ne précise pas quelle intention j’avais choisie. À moi de m’en souvenir.",
   "stats": "Statistiques dans l’application",

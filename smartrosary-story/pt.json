@@ -181,6 +181,7 @@
   "homeTitle": "O meu terço em casa",
   "homeStory": "Também sou um grande entusiasta da domótica. Por isso criei um cartão para o Home Assistant. No painel vejo quando rezei. E, se me esquecer de rezar, posso configurar um lembrete para o fim do dia.",
   "homeLink": "O meu cartão e exemplos de automações",
+  "homeDemo": "Dados de exemplo",
   "homeAlt": "O meu cartão Smart Rosary com o histórico de oração dos últimos sete dias",
   "tracker": "No ecrã maior vejo também quanto tempo dediquei à oração e posso consultar os registos de hoje em detalhe. O histórico não indica qual foi a intenção que escolhi. Ainda tenho de me lembrar disso.",
   "stats": "Estatísticas na aplicação",

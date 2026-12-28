@@ -181,6 +181,7 @@
   "homeTitle": "Mi rosario en casa",
   "homeStory": "También me apasiona la domótica. Por eso creé una tarjeta para Home Assistant. En mi panel puedo ver cuándo he rezado y configurar un recordatorio por la noche por si se me olvida rezar.",
   "homeLink": "Mi tarjeta y ejemplos de automatizaciones",
+  "homeDemo": "Datos de ejemplo",
   "homeAlt": "Mi tarjeta Smart Rosary con el historial de oración de los últimos siete días",
   "tracker": "En la pantalla más grande también veo cuánto tiempo he dedicado a la oración y puedo revisar los registros de hoy. El historial no indica qué intención elegí. Eso todavía tengo que recordarlo yo.",
   "stats": "Estadísticas en la aplicación",
