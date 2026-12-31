@@ -44,6 +44,30 @@
         typeof pack.entries[i]?.desc === 'string' && pack.entries[i].desc.trim())) return pack;
   }
 
+  // Mirror FocusList.h. The row stays in its layout slot while the card
+  // shrinks towards a scrollable edge. Keep both end stops fully readable.
+  function focusRows(list) {
+    const height = list.clientHeight;
+    if (!height) return;
+    const top = list.getBoundingClientRect().top;
+    const above = list.scrollTop, below = list.scrollHeight - height - above;
+    const band = height * .34;
+    for (const row of list.children) {
+      const box = row.getBoundingClientRect();
+      const y = box.top - top + box.height / 2;
+      if (y < -box.height / 2 || y > height + box.height / 2) continue;
+      const t = Math.max(0, Math.min(band-y,above), Math.min(band-height+y,below)) / band;
+      const weight = t * t * (3 - 2 * t);
+      row.style.setProperty('--alpha', 1 - weight * 120 / 255);
+      row.style.setProperty('--zoom', 1 - weight * 36 / 256);
+      row.style.setProperty('--offset', weight * 6 + '%');
+    }
+  }
+  for (const list of section.querySelectorAll('.example-rows')) {
+    list.addEventListener('scroll', () => focusRows(list), {passive:true});
+    if (window.ResizeObserver) new ResizeObserver(() => focusRows(list)).observe(list);
+  }
+
   function display(date, catalog) {
     const year = date.getFullYear(), month = date.getMonth();
     const pack = annual(catalog, 'papal-' + year + '-' + lang, year);
@@ -104,7 +128,7 @@
           const assigned = mystery(pack.months[index-1]);
           if (assigned) {
             const subtitle = document.createElement('small');
-            subtitle.dataset.set = assigned.set;
+            row.dataset.set = assigned.set;
             subtitle.textContent = assigned.mystery;
             row.append(subtitle);
           }
@@ -120,6 +144,7 @@
     meaning.hidden = !current;
     meaning.textContent = current?.desc || '';
     section.hidden = false;
+    section.querySelectorAll('.example-rows').forEach(focusRows);
     return !!current;
   }
 
