@@ -21,8 +21,8 @@ if (!help.length || help.some(e => !e.includes('<loc>' + handbook))) throw Error
 // imported sitemaps already carry their own per-page content dates.
 const modified = {
   '': '2026-12-28',
-  'smartrosary-web-installer/': '2026-12-31',
-  'smartrosary-dashboard/': '2026-12-31',
+  'smartrosary-web-installer/': '2027-01-01',
+  'smartrosary-dashboard/': '2027-01-01',
   'smartrosary-audio/': '2026-12-16',
   'smartrosary-intentions/': '2026-12-20',
   'smartrosary-history-editor/': '2026-12-21',
@@ -33,7 +33,7 @@ const modified = {
 const appLanguages = ['de', 'en', 'es', 'fr', 'pl', 'pt'];
 for (const [site, languages, date] of [
   ['smartrosary-case', [...appLanguages, 'it', 'la'], '2026-12-23'],
-  ['smartrosary-desktop-app', appLanguages, '2026-12-31'],
+  ['smartrosary-desktop-app', appLanguages, '2027-01-01'],
   ['smartrosary-ha', appLanguages, '2026-12-29']
 ]) {
   for (const language of languages) modified[site + '/' + language + '.html'] = date;
